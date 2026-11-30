@@ -159,6 +159,7 @@
     footer a { color: var(--teal-light); text-decoration: none; }
     @media (max-width: 768px) { .nav-links { display: none; } .histoire { grid-template-columns: 1fr; gap: 2rem; } .contact-block { padding: 2rem; } }
       .breadcrumb-nav{position:static;height:auto;padding:0;background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;justify-content:flex-start;z-index:auto}
+.aop-band{display:grid;grid-template-columns:160px minmax(0,1fr);gap:2.5rem;align-items:center}.aop-band img{width:160px;height:auto;display:block}.aop-band p{max-width:62ch}.aop-band p+p{margin-top:.8rem}@media(max-width:600px){.aop-band{grid-template-columns:minmax(0,1fr);gap:1.5rem}.aop-band img{width:120px}}
 </style>
 <meta property="og:title" content="Thomas Lécussan, télépilote de drone | OrizonDrone">
 <meta property="og:description" content="Thomas Lécussan, télépilote certifié CATS formé à la photogrammétrie, basé à Boussens (31). Matériel, parcours et méthode de travail d&#x27;OrizonDrone.">
@@ -171,20 +172,25 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#050606">
 <link rel="stylesheet" href="/typo.css">
+<link rel="stylesheet" href="/navpc.css">
+<link rel="stylesheet" href="/moderne.css">
 </head>
 <body>
 
-  <nav>
-    <a href="https://www.orizondrone.fr/" class="nav-logo">ORIZON<span>DRONE</span></a>
-    <ul class="nav-links">
-      <li><a href="/photogrammetrie-drone/">Photogrammétrie</a></li>
-      <li><a href="/inspection-drone/">Inspection</a></li>
-      <li><a href="/nettoyage-drone/">Nettoyage</a></li>
-      <li><a href="/captation-aerienne/">Captation</a></li>
-      <li><a href="/journal/">Journal</a></li>
-      <li><a href="https://www.orizondrone.fr/#contact" style="color:var(--teal-light)">Devis gratuit</a></li>
+  <nav class="odn" aria-label="Menu principal">
+  <div class="nav-in odn-in">
+    <a href="/" class="nav-logo odn-logo" aria-label="OrizonDrone, accueil">ORIZON<span>DRONE</span></a>
+    <ul class="odn-links">
+      <li class="odn-dd"><button type="button" aria-haspopup="true">Prestations<i class="odn-chev"></i></button>
+        <div class="odn-panel "><div class="odn-grid"><a class="odn-svc" href="/photogrammetrie-drone/"><b>Photogrammétrie et 3D</b><small>Relevés 3D de bâtiments, de patrimoine et de terrains.</small><i>nuage de points · 3D · ortho</i></a><a class="odn-svc" href="/inspection-drone/"><b>Inspection</b><small>Toitures, façades et bâtiments, avec rapport sur demande.</small><i>photos · 3D · rapport</i></a><a class="odn-svc" href="/nettoyage-drone/"><b>Nettoyage et démoussage</b><small>Toitures et façades, par drone et à la perche.</small><i>certifié Certibiocide</i></a><a class="odn-svc" href="/captation-aerienne/"><b>Photo et vidéo aérienne</b><small>Chantiers, sites et bâtiments, vus du ciel.</small><i>photo · vidéo</i></a><a class="odn-feat" href="/realisations/abbaye-de-bonnefont/"><img src="/real_bonnefont.webp" alt="" loading="lazy" width="320" height="180"><span><b>Dernière réalisation</b>Abbaye de Bonnefont, relevé 3D</span></a></div></div></li>
+      <li class="odn-dd"><button type="button" aria-haspopup="true">Journal<i class="odn-chev"></i></button>
+        <div class="odn-panel odn-jour"><div class="odn-grid"><a class="odn-art" href="/journal/inspection-batiments-agricoles-drone/"><img src="/stab_vue.webp" alt="" loading="lazy" width="320" height="180"><i>Inspection · 19 nov. 2026</i><b>Inspecter des bâtiments agricoles : une stabulation du Comminges</b></a><a class="odn-art" href="/journal/inspection-toiture-drone-rapport-leucate/"><img src="/leu_vue3d.webp" alt="" loading="lazy" width="320" height="180"><i>Inspection · 17 nov. 2026</i><b>Inspection de toitures avec rapport : une résidence à Leucate</b></a><a class="odn-art" href="/journal/orthophoto-facade-drone/"><img src="/bonnefont_ortho_est_vue.webp" alt="" loading="lazy" width="320" height="180"><i>Photogrammétrie · 14 nov. 2026</i><b>Orthophoto de façade : comment on obtient 2 mm par pixel</b></a><div class="odn-side"><a class="odn-real" href="/realisations/abbaye-de-bonnefont/"><i>Réalisation</i><b>Abbaye de Bonnefont</b><small>Relevé 3D d'un monument historique</small></a><a class="odn-more" href="/journal/">Tous les articles</a><a class="odn-more" href="/realisations/">Toutes les réalisations</a></div></div></div></li>
+      <li class="odn-dd"><button type="button" aria-haspopup="true" aria-current="page">À propos<i class="odn-chev"></i></button>
+        <div class="odn-panel odn-about"><div class="odn-grid"><a class="odn-box" href="/a-propos/"><i>Qui je suis</i><b>Thomas Lécussan</b><small>Télépilote certifié, basé à Boussens. De l'informatique aux drones industriels.</small><span>Mon parcours</span></a><a class="odn-box" href="/faq/"><i>Questions fréquentes</i><ul><li>Quels fichiers vais-je recevoir ?</li><li>Combien de temps entre le vol et la livraison ?</li><li>Faut-il une autorisation pour faire voler un drone ?</li></ul><span>Toutes les réponses</span></a><div class="odn-box odn-contact"><i>Me contacter</i><a class="odn-bigtel" href="tel:0759654934">07 59 65 49 34</a><a href="mailto:orizondrone@gmail.com">orizondrone@gmail.com</a><a class="odn-cta" href="/#contact">Demander un devis</a></div></div></div></li>
     </ul>
-  </nav>
+    <div class="odn-right"><a class="odn-tel" href="tel:0759654934">07 59 65 49 34</a><a class="odn-cta" href="/#contact">Devis gratuit</a></div>
+  </div>
+</nav>
 
   <div class="breadcrumb">
     <nav class="breadcrumb-nav" aria-label="Fil d'Ariane">
@@ -204,7 +210,7 @@
   <div class="divider"></div>
 
   <!-- HISTOIRE -->
-  <section>
+  <section class="m-light">
     <div class="container">
       <p class="section-label">Mon parcours</p>
       <h2 class="section-title">De l'informatique<br />au drone professionnel</h2>
@@ -243,8 +249,25 @@
 
   <div class="divider"></div>
 
+  <!-- RÉSEAU AOP-DRONES -->
+  <section class="m-dark aop-sec">
+    <div class="container">
+      <div class="aop-band">
+        <img src="/aop_blanc.png" alt="Logo AOP-Drones, Alliance des opérateurs professionnels" width="160" height="160" loading="lazy">
+        <div>
+          <p class="section-label">Réseau professionnel</p>
+          <h2 class="section-title">Membre fondateur d'AOP-Drones</h2>
+          <p>Je fais partie des membres fondateurs de l'Alliance des opérateurs professionnels, AOP-Drones, un réseau de télépilotes professionnels en France. J'en suis aussi le trésorier.</p>
+          <p>Entre membres, on partage nos méthodes, nos retours de terrain et nos outils de préparation de mission. Pour vous, c'est un pilote qui ne travaille pas seul dans son coin.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
   <!-- MATÉRIEL -->
-  <section>
+  <section class="m-light">
     <div class="container">
       <p class="section-label">Matériel</p>
       <h2 class="section-title">Des drones industriels,<br />pas des drones grand public</h2>
@@ -325,7 +348,7 @@
   <div class="divider"></div>
 
   <!-- VALEURS -->
-  <section>
+  <section class="m-dark">
     <div class="container">
       <p class="section-label">Ce qui me différencie</p>
       <h2 class="section-title">Pourquoi choisir<br />OrizonDrone</h2>
@@ -361,7 +384,7 @@
   <div class="divider"></div>
 
   <!-- CONTACT -->
-  <section>
+  <section class="m-color">
     <div class="container">
       <div class="contact-block">
         <h2>On se parle ?</h2>
@@ -381,10 +404,15 @@
     </div>
   </section>
 
-  <footer>
-    <p>© 2026 OrizonDrone · Thomas · Boussens, Haute-Garonne (31) · <a href="https://www.orizondrone.fr/">Retour au site principal</a></p>
-    <p><a href="https://maps.app.goo.gl/aN3R9VPxpdG8Y1Qp6" rel="noopener">Voir les avis clients sur Google</a></p>
-  </footer>
+  <footer class="odf">
+  <div class="odf-in">
+    <div class="odf-id"><a href="/" class="odf-logo">ORIZON<span>DRONE</span></a><p>Photogrammétrie, inspection et nettoyage par drone. Thomas Lécussan, télépilote basé à Boussens (31).</p><a class="odf-tel" href="tel:0759654934">07 59 65 49 34</a><a class="odf-mail" href="mailto:orizondrone@gmail.com">orizondrone@gmail.com</a><a class="odf-cta" href="/#contact">Demander un devis</a><a class="odf-aop" href="/a-propos/"><img src="/aop_blanc.png" alt="" width="40" height="40" loading="lazy"><span>Membre fondateur d'AOP-Drones</span></a></div>
+    <div class="odf-col"><h2>Prestations</h2><ul><li><a href="/photogrammetrie-drone/">Photogrammétrie et 3D</a></li><li><a href="/inspection-drone/">Inspection</a></li><li><a href="/nettoyage-drone/">Nettoyage et démoussage</a></li><li><a href="/captation-aerienne/">Photo et vidéo aérienne</a></li></ul></div>
+    <div class="odf-col odf-zone"><h2>Zone d'intervention</h2><p>Comminges et Haute-Garonne, environ 40 km autour de Boussens, et plus loin sur demande.</p><ul><li><a href="/cazeres/">Cazères<span>10 km</span></a></li><li><a href="/saint-gaudens/">Saint-Gaudens<span>25 km</span></a></li><li><a href="/carbonne/">Carbonne<span>30 km</span></a></li><li><a href="/montrejeau/">Montréjeau<span>35 km</span></a></li><li><a href="/saint-girons/">Saint-Girons<span>40 km</span></a></li><li><a href="/muret/">Muret<span>45 km</span></a></li><li><a href="/luchon/">Luchon<span>70 km</span></a></li><li><a href="/foix/">Foix<span>75 km</span></a></li></ul></div>
+    <div class="odf-col"><h2>OrizonDrone</h2><ul><li><a href="/realisations/">Réalisations</a></li><li><a href="/journal/">Journal</a></li><li><a href="/faq/">Questions fréquentes</a></li><li><a href="/a-propos/">À propos</a></li></ul></div>
+  </div>
+  <div class="odf-bot"><p>© 2026 OrizonDrone · Thomas Lécussan · Boussens, Haute-Garonne (31)</p><div><a href="https://maps.app.goo.gl/aN3R9VPxpdG8Y1Qp6" rel="noopener">Avis Google</a><a href="https://www.linkedin.com/company/146677976/" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/profile.php?id=61564892135851" rel="noopener">Facebook</a><a href="/legal/">Informations légales</a><a href="/mentions-legales/">Mentions légales</a><a href="/cgv/">CGV</a><a href="/politique-confidentialite/">Confidentialité</a><a href="/cookies/">Cookies</a></div></div>
+</footer>
 
 <script src="/menu.js" defer></script>
 </body>

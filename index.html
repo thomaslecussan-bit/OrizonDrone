@@ -816,6 +816,7 @@ nav.scrolled {
   .schema-grid { grid-template-columns: 1fr; }
   .schema-canvas-wrap { height: 200px; }
 }
+.aop-line{display:flex;align-items:center;gap:.8rem;margin:.2rem 0 1rem}.aop-line img{width:44px;height:44px;flex:none}.aop-line span{font-size:.9rem;line-height:1.4}
 </style>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -823,6 +824,8 @@ nav.scrolled {
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#050606">
 <link rel="stylesheet" href="/typo.css">
+<link rel="stylesheet" href="/navpc.css">
+<link rel="stylesheet" href="/moderne.css">
 </head>
 <body>
 
@@ -830,45 +833,18 @@ nav.scrolled {
 
 
 
-<nav>
-  <div class="nav-in">
-    <a href="/" class="logo" aria-label="OrizonDrone, accueil"><span class="lg">ORIZON<b>DRONE</b></span></a>
-    <ul>
-      <li class="nav-dropdown">
-        <a href="#livrables">Prestations ▾</a>
-        <div class="dropdown-menu">
-          <div class="dropdown-menu-inner">
-            <a href="/photogrammetrie-drone/">Photogrammétrie & 3D</a>
-            <a href="#livrables">Topographie & cartographie</a>
-            <a href="/inspection-drone/">Inspection technique</a>
-            <a href="/nettoyage-drone/">Nettoyage par drone</a>
-            <a href="/captation-aerienne/">Captation aérienne</a>
-          </div>
-        </div>
-      </li>
-      <li><a href="#realisations">Réalisations</a></li>
-      <li><a href="/faq/">FAQ</a></li>
-      <li><a href="/journal/">Journal</a></li>
-      <li><a href="/a-propos/">À propos</a></li>
-      <li class="nav-dropdown">
-        <a href="#zone">Zone ▾</a>
-        <div class="dropdown-menu">
-          <div class="dropdown-menu-inner">
-            <div class="dropdown-label">Haute-Garonne (31)</div>
-            <a href="/saint-gaudens/">Saint-Gaudens</a>
-            <a href="/cazeres/">Cazères</a>
-            <a href="/carbonne/">Carbonne</a>
-            <a href="/muret/">Muret</a>
-            <a href="/montrejeau/">Montréjeau</a>
-            <a href="/luchon/">Luchon</a>
-            <div class="dropdown-label">Ariège (09)</div>
-            <a href="/foix/">Foix</a>
-            <a href="/saint-girons/">Saint-Girons</a>
-          </div>
-        </div>
-      </li>
-      <li><a href="#contact" class="nav-cta">Devis gratuit</a></li>
+<nav class="odn odn-home" aria-label="Menu principal">
+  <div class="nav-in odn-in">
+    <a href="/" class="logo odn-logo" aria-label="OrizonDrone, accueil"><span class="lg">ORIZON<b>DRONE</b></span></a>
+    <ul class="odn-links">
+      <li class="odn-dd"><button type="button" aria-haspopup="true">Prestations<i class="odn-chev"></i></button>
+        <div class="odn-panel "><div class="odn-grid"><a class="odn-svc" href="/photogrammetrie-drone/"><b>Photogrammétrie et 3D</b><small>Relevés 3D de bâtiments, de patrimoine et de terrains.</small><i>nuage de points · 3D · ortho</i></a><a class="odn-svc" href="/inspection-drone/"><b>Inspection</b><small>Toitures, façades et bâtiments, avec rapport sur demande.</small><i>photos · 3D · rapport</i></a><a class="odn-svc" href="/nettoyage-drone/"><b>Nettoyage et démoussage</b><small>Toitures et façades, par drone et à la perche.</small><i>certifié Certibiocide</i></a><a class="odn-svc" href="/captation-aerienne/"><b>Photo et vidéo aérienne</b><small>Chantiers, sites et bâtiments, vus du ciel.</small><i>photo · vidéo</i></a><a class="odn-feat" href="/realisations/abbaye-de-bonnefont/"><img src="/real_bonnefont.webp" alt="" loading="lazy" width="320" height="180"><span><b>Dernière réalisation</b>Abbaye de Bonnefont, relevé 3D</span></a></div></div></li>
+      <li class="odn-dd"><button type="button" aria-haspopup="true">Journal<i class="odn-chev"></i></button>
+        <div class="odn-panel odn-jour"><div class="odn-grid"><a class="odn-art" href="/journal/inspection-batiments-agricoles-drone/"><img src="/stab_vue.webp" alt="" loading="lazy" width="320" height="180"><i>Inspection · 19 nov. 2026</i><b>Inspecter des bâtiments agricoles : une stabulation du Comminges</b></a><a class="odn-art" href="/journal/inspection-toiture-drone-rapport-leucate/"><img src="/leu_vue3d.webp" alt="" loading="lazy" width="320" height="180"><i>Inspection · 17 nov. 2026</i><b>Inspection de toitures avec rapport : une résidence à Leucate</b></a><a class="odn-art" href="/journal/orthophoto-facade-drone/"><img src="/bonnefont_ortho_est_vue.webp" alt="" loading="lazy" width="320" height="180"><i>Photogrammétrie · 14 nov. 2026</i><b>Orthophoto de façade : comment on obtient 2 mm par pixel</b></a><div class="odn-side"><a class="odn-real" href="/realisations/abbaye-de-bonnefont/"><i>Réalisation</i><b>Abbaye de Bonnefont</b><small>Relevé 3D d'un monument historique</small></a><a class="odn-more" href="/journal/">Tous les articles</a><a class="odn-more" href="/realisations/">Toutes les réalisations</a></div></div></div></li>
+      <li class="odn-dd"><button type="button" aria-haspopup="true">À propos<i class="odn-chev"></i></button>
+        <div class="odn-panel odn-about"><div class="odn-grid"><a class="odn-box" href="/a-propos/"><i>Qui je suis</i><b>Thomas Lécussan</b><small>Télépilote certifié, basé à Boussens. De l'informatique aux drones industriels.</small><span>Mon parcours</span></a><a class="odn-box" href="/faq/"><i>Questions fréquentes</i><ul><li>Quels fichiers vais-je recevoir ?</li><li>Combien de temps entre le vol et la livraison ?</li><li>Faut-il une autorisation pour faire voler un drone ?</li></ul><span>Toutes les réponses</span></a><div class="odn-box odn-contact"><i>Me contacter</i><a class="odn-bigtel" href="tel:0759654934">07 59 65 49 34</a><a href="mailto:orizondrone@gmail.com">orizondrone@gmail.com</a><a class="odn-cta" href="/#contact">Demander un devis</a></div></div></div></li>
     </ul>
+    <div class="odn-right"><a class="odn-tel" href="tel:0759654934">07 59 65 49 34</a><a class="odn-cta" href="/#contact">Devis gratuit</a></div>
   </div>
 </nav>
 
@@ -1157,6 +1133,7 @@ body{background:var(--z-bg)}
     <div class="j-fb" id="j-fb" role="img" aria-label="Modèle 3D photogrammétrique d'un centre équestre"></div>
     <div class="j-shade"></div>
     <div class="j-hud" id="j-hud" aria-hidden="true"></div>
+    <a class="j-aop" href="/a-propos/"><img src="/aop_blanc.png" alt="" width="64" height="64"><span>Membre fondateur<b>AOP-Drones</b></span></a>
     <div class="j-txt">
       <h1 class="j-rise">Vos bâtiments, <em>relevés en 3D</em> depuis le ciel.</h1>
       <p class="j-lead j-rise j-d1">Photogrammétrie par drone dans le Comminges et en Haute-Garonne. Nuages de points, modèles 3D et orthophotos, à l'échelle et géoréférencés.</p>
@@ -1179,7 +1156,7 @@ body{background:var(--z-bg)}
 </section>
 
 <!-- LIVRABLES -->
-<section class="z-sec" id="livrables">
+<section class="z-sec z-light" id="livrables">
   <div class="z-wrap">
     <div class="z-eye">Ce que vous recevez</div>
     <h2 class="z-h2">Des livrables <em>adaptés à vos outils</em>.</h2>
@@ -1228,7 +1205,7 @@ body{background:var(--z-bg)}
 </section>
 
 <!-- POUR QUI -->
-<section class="z-sec" id="clients">
+<section class="z-sec z-light" id="clients">
   <div class="z-wrap">
     <div class="z-eye">Pour qui</div>
     <h2 class="z-h2">Pour ceux qui <em>dessinent</em>, chiffrent et décident.</h2>
@@ -1275,7 +1252,7 @@ body{background:var(--z-bg)}
 </section>
 
 <!-- DÉROULÉ + CHIFFRAGE -->
-<section class="z-sec" id="deroule">
+<section class="z-sec z-light" id="deroule">
   <div class="z-wrap">
     <div class="z-eye">Comment ça se passe</div>
     <h2 class="z-h2">Simple, du premier appel <em>à la livraison</em>.</h2>
@@ -1326,6 +1303,7 @@ body{background:var(--z-bg)}
       <div class="form-info">
         <h3>Devis gratuit, sans engagement.</h3>
         <p class="who"><b>Thomas Lécussan</b>, télépilote de drone certifié et formé à la photogrammétrie. J'interviens moi-même sur chaque mission, du plan de vol à la livraison des fichiers.</p>
+        <p class="aop-line"><img src="/aop_blanc.png" alt="" width="44" height="44" loading="lazy"><span>Membre fondateur d'<b>AOP-Drones</b>, l'Alliance des opérateurs professionnels.</span></p>
         <p>Décrivez votre projet en quelques mots : le site, ce que vous voulez obtenir, vos délais. Je vous rappelle pour cadrer la mission et vous envoie un devis précis et gratuit.</p>
         <div class="form-contact-item">
           <div class="form-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.67A2 2 0 012 1h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></div>
@@ -1418,18 +1396,14 @@ if(form){
 
 <div class="z-other"><div class="z-wrap">Vous cherchez le nettoyage de toiture, de façade ou de panneaux solaires par drone ? <a href="/nettoyage-drone/">Voir la prestation nettoyage</a></div></div>
 
-<footer>
-  <div class="ft-in">
-    <div class="logo" style="justify-content:center;"><span class="lg">ORIZON<b>DRONE</b></span></div>
-    <p>© 2026 OrizonDrone · Thomas · Boussens, Haute-Garonne (31)</p>
-    <div class="ft-links">
-      <a href="https://www.linkedin.com/company/146677976/" rel="noopener">LinkedIn</a>
-      <a href="https://www.facebook.com/profile.php?id=61564892135851" rel="noopener">Facebook</a>
-      <a href="https://maps.app.goo.gl/aN3R9VPxpdG8Y1Qp6" rel="noopener">Avis Google</a>
-      <a href="mailto:orizondrone@gmail.com">Contact</a>
-      <a href="/legal/">Informations légales</a>
-    </div>
+<footer class="odf">
+  <div class="odf-in">
+    <div class="odf-id"><a href="/" class="odf-logo">ORIZON<span>DRONE</span></a><p>Photogrammétrie, inspection et nettoyage par drone. Thomas Lécussan, télépilote basé à Boussens (31).</p><a class="odf-tel" href="tel:0759654934">07 59 65 49 34</a><a class="odf-mail" href="mailto:orizondrone@gmail.com">orizondrone@gmail.com</a><a class="odf-cta" href="/#contact">Demander un devis</a><a class="odf-aop" href="/a-propos/"><img src="/aop_blanc.png" alt="" width="40" height="40" loading="lazy"><span>Membre fondateur d'AOP-Drones</span></a></div>
+    <div class="odf-col"><h2>Prestations</h2><ul><li><a href="/photogrammetrie-drone/">Photogrammétrie et 3D</a></li><li><a href="/inspection-drone/">Inspection</a></li><li><a href="/nettoyage-drone/">Nettoyage et démoussage</a></li><li><a href="/captation-aerienne/">Photo et vidéo aérienne</a></li></ul></div>
+    <div class="odf-col odf-zone"><h2>Zone d'intervention</h2><p>Comminges et Haute-Garonne, environ 40 km autour de Boussens, et plus loin sur demande.</p><ul><li><a href="/cazeres/">Cazères<span>10 km</span></a></li><li><a href="/saint-gaudens/">Saint-Gaudens<span>25 km</span></a></li><li><a href="/carbonne/">Carbonne<span>30 km</span></a></li><li><a href="/montrejeau/">Montréjeau<span>35 km</span></a></li><li><a href="/saint-girons/">Saint-Girons<span>40 km</span></a></li><li><a href="/muret/">Muret<span>45 km</span></a></li><li><a href="/luchon/">Luchon<span>70 km</span></a></li><li><a href="/foix/">Foix<span>75 km</span></a></li></ul></div>
+    <div class="odf-col"><h2>OrizonDrone</h2><ul><li><a href="/realisations/">Réalisations</a></li><li><a href="/journal/">Journal</a></li><li><a href="/faq/">Questions fréquentes</a></li><li><a href="/a-propos/">À propos</a></li></ul></div>
   </div>
+  <div class="odf-bot"><p>© 2026 OrizonDrone · Thomas Lécussan · Boussens, Haute-Garonne (31)</p><div><a href="https://maps.app.goo.gl/aN3R9VPxpdG8Y1Qp6" rel="noopener">Avis Google</a><a href="https://www.linkedin.com/company/146677976/" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/profile.php?id=61564892135851" rel="noopener">Facebook</a><a href="/legal/">Informations légales</a><a href="/mentions-legales/">Mentions légales</a><a href="/cgv/">CGV</a><a href="/politique-confidentialite/">Confidentialité</a><a href="/cookies/">Cookies</a></div></div>
 </footer>
 
 
