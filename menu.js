@@ -24,7 +24,7 @@
   var holder=nav.querySelector('.nav-in')||nav;holder.appendChild(b);
   var m=document.createElement('div');m.id='mnav';m.setAttribute('aria-label','Menu');
   var B=((document.currentScript&&document.currentScript.src)||'/menu.js').replace(/menu\.js.*$/,''),IX='';
-  var L=[['/photogrammetrie-drone/','Photogrammétrie et 3D','Nuages de points, modèles 3D, orthophotos'],['/inspection-drone/','Inspection','Toitures, façades, bâtiments'],['/nettoyage-drone/','Nettoyage et démoussage','Par drone et à la perche'],['/captation-aerienne/','Photo et vidéo aérienne',''],['/realisations/','Réalisations',''],['/journal/','Journal de chantier',''],['/faq/','Questions fréquentes',''],['/a-propos/','À propos','']];
+  var L=[['/photogrammetrie-drone/','Photogrammétrie et 3D','Nuages de points, modèles 3D, orthophotos'],['/inspection-drone/','Inspection','Toitures, façades, bâtiments'],['/nettoyage-drone/','Nettoyage et démoussage','Par drone et à la perche'],['/captation-aerienne/','Photo et vidéo aérienne',''],['/particuliers/','Particuliers : votre maison en 3D','Mesures et état de toiture'],['/realisations/','Réalisations',''],['/journal/','Journal de chantier',''],['/faq/','Questions fréquentes',''],['/a-propos/','À propos','']];
   var h='';L.forEach(function(l){h+='<a href="'+B+l[0].slice(1)+IX+'">'+l[1]+(l[2]?'<small>'+l[2]+'</small>':'')+'</a>';});
   h+='<a class="mnav-cta" href="'+B+(IX?'index.html':'')+'#contact">Demander un devis</a><a class="mnav-tel" href="tel:0759654934">07 59 65 49 34</a>';
   m.innerHTML=h;document.body.appendChild(m);
