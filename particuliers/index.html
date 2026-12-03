@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mesure de toiture par drone pour particuliers | Votre maison en 3D | OrizonDrone</title>
-  <meta name="description" content="Votre maison scannée par drone en une visite : modèle 3D en ligne pour mesurer votre toiture, vérifier les tuiles et les chéneaux. Mesures et bilan de toiture. Comminges, Haute-Garonne." />
+  <title>Maison en 3D, métré de toiture et plans par drone | Particuliers | OrizonDrone</title>
+  <meta name="description" content="Votre maison relevée par drone et modélisée en 3D : mesurez et inspectez votre toiture en ligne, métré et rapport d'inspection, plans des façades pour votre déclaration de travaux. Comminges, Haute-Garonne." />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.orizondrone.fr/particuliers/" />
-  <meta property="og:title" content="Mesure de toiture par drone pour particuliers | Votre maison en 3D | OrizonDrone" />
-  <meta property="og:description" content="Votre maison scannée par drone en une visite : modèle 3D en ligne pour mesurer votre toiture, vérifier les tuiles et les chéneaux. Mesures et bilan de toiture. Comminges, Haute-Garonne." />
+  <meta property="og:title" content="Maison en 3D, métré de toiture et plans par drone | Particuliers | OrizonDrone" />
+  <meta property="og:description" content="Votre maison relevée par drone et modélisée en 3D : mesurez et inspectez votre toiture en ligne, métré et rapport d'inspection, plans des façades pour votre déclaration de travaux. Comminges, Haute-Garonne." />
   <meta property="og:url" content="https://www.orizondrone.fr/particuliers/" />
   <meta property="og:type" content="website" />
   <script type="application/ld+json">
@@ -18,9 +18,9 @@
   {
    "@type": "Service",
    "@id": "https://www.orizondrone.fr/particuliers/#service",
-   "name": "Modélisation 3D de maison et mesure de toiture par drone pour particuliers",
+   "name": "Modélisation 3D de maison, métré de toiture et plans de façades par drone pour particuliers",
    "serviceType": "Mesure de toiture par drone",
-   "description": "Votre maison scannée par drone en une visite : modèle 3D en ligne pour mesurer votre toiture, vérifier les tuiles et les chéneaux. Mesures et bilan de toiture. Comminges, Haute-Garonne.",
+   "description": "Votre maison relevée par drone et modélisée en 3D : mesurez et inspectez votre toiture en ligne, métré et rapport d'inspection, plans des façades pour votre déclaration de travaux. Comminges, Haute-Garonne.",
    "audience": {
     "@type": "Audience",
     "audienceType": "Particuliers"
@@ -161,6 +161,16 @@
     .pst p{color:var(--text-muted);font-size:.9rem;line-height:1.65}
     .more{margin-top:2rem;color:var(--text-muted)}.more a{color:var(--teal-light)}
     .pfs{max-width:820px}
+    .pf-plan{margin:1.5rem 0 0;background:#fff;border:1px solid var(--border);border-radius:10px;padding:1.1rem}
+    .pf-plan-t{font-weight:700;color:#111;margin:0 0 .7rem;font-size:1rem}
+    .pf-plan input{position:absolute;opacity:0;pointer-events:none}
+    .pf-plan label{display:inline-block;margin:0 .35rem .5rem 0;padding:.4rem .85rem;border:1.5px solid #0F766E;border-radius:999px;color:#0F766E;font-size:.85rem;font-weight:600;cursor:pointer}
+    .pf-plan input:checked+label{background:#0F766E;color:#fff}
+    .pf-plan input:focus-visible+label{outline:2px solid #0F766E;outline-offset:2px}
+    .pf-plan-v figure{display:none;margin:.4rem 0 0}.pf-plan-v img{width:100%;height:auto;display:block}
+    .pf-plan-v .pfp-toiture img{max-width:430px;margin:0 auto}
+    #pfp-toiture:checked~.pf-plan-v .pfp-toiture,#pfp-sud:checked~.pf-plan-v .pfp-sud,#pfp-nord:checked~.pf-plan-v .pfp-nord,#pfp-est:checked~.pf-plan-v .pfp-est,#pfp-ouest:checked~.pf-plan-v .pfp-ouest{display:block}
+    .pf-plan-c{font-size:.82rem;color:#666;margin:.7rem 0 0;line-height:1.5}
     .pf{border:1px solid var(--border);border-radius:8px;margin-bottom:.75rem;background:var(--bg-card)}
     .pf summary{cursor:pointer;list-style:none;padding:1.15rem 3rem 1.15rem 1.5rem;position:relative}
     .pf summary::-webkit-details-marker{display:none}
@@ -181,9 +191,9 @@
 <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#050606">
-<link rel="stylesheet" href="/typo.css">
-<link rel="stylesheet" href="/navpc.css">
-<link rel="stylesheet" href="/moderne.css">
+<link rel="stylesheet" href="/typo.css?v=20261203a">
+<link rel="stylesheet" href="/navpc.css?v=20261203a">
+<link rel="stylesheet" href="/moderne.css?v=20261203a">
 </head>
 <body>
 
@@ -194,7 +204,7 @@
       <li class="odn-dd"><button type="button" aria-haspopup="true">Professionnels<i class="odn-chev"></i></button>
         <div class="odn-panel "><div class="odn-grid"><a class="odn-svc" href="/photogrammetrie-drone/"><b>Photogrammétrie et 3D</b><small>Relevés 3D de bâtiments, de patrimoine et de terrains.</small><i>nuage de points · 3D · ortho</i></a><a class="odn-svc" href="/inspection-drone/"><b>Inspection</b><small>Toitures, façades et bâtiments, avec rapport sur demande.</small><i>photos · 3D · rapport</i></a><a class="odn-svc" href="/nettoyage-drone/"><b>Nettoyage et démoussage</b><small>Toitures et façades, par drone et à la perche.</small><i>certifié Certibiocide</i></a><a class="odn-svc" href="/captation-aerienne/"><b>Photo et vidéo aérienne</b><small>Chantiers, sites et bâtiments, vus du ciel.</small><i>photo · vidéo</i></a><a class="odn-feat" href="/realisations/abbaye-de-bonnefont/"><img src="/real_bonnefont.webp" alt="" loading="lazy" width="320" height="180"><span><b>Dernière réalisation</b>Abbaye de Bonnefont, relevé 3D</span></a></div></div></li>
       <li class="odn-dd"><button type="button" aria-haspopup="true" aria-current="page">Particuliers<i class="odn-chev"></i></button>
-        <div class="odn-panel "><div class="odn-grid"><a class="odn-svc" href="/particuliers/#maison-3d"><b>Ma maison en 3D</b><small>Votre maison scannée par drone, à mesurer vous-même en ligne.</small><i>modèle 3D · mesures</i></a><a class="odn-svc" href="/particuliers/#mesures"><b>Mesures de la maison</b><small>Surfaces de toiture, longueurs et façades, mesurées pour vous.</small><i>toiture · façades</i></a><a class="odn-svc" href="/particuliers/#bilan"><b>Bilan de la toiture</b><small>Chaque défaut repéré, numéroté et classé par urgence.</small><i>rapport PDF</i></a><a class="odn-svc" href="/nettoyage-drone/"><b>Démoussage de toiture</b><small>Par drone et à la perche, depuis le sol.</small><i>certifié Certibiocide</i></a><a class="odn-feat" href="/particuliers/"><img src="/net_a_ap.webp" alt="" loading="lazy" width="320" height="180"><span><b>Nouveau</b>Votre maison en 3D, mesurée depuis le ciel</span></a></div></div></li>
+        <div class="odn-panel "><div class="odn-grid"><a class="odn-svc" href="/particuliers/"><b>Votre maison en 3D</b><small>Votre maison relevée par drone, à mesurer et inspecter vous-même en ligne.</small><i>modèle 3D · navigateur</i></a><a class="odn-svc" href="/particuliers/"><b>Métré et inspection de toiture</b><small>Surfaces, plan coté et rapport d'inspection détaillé.</small><i>plan · rapport PDF</i></a><a class="odn-svc" href="/plans-declaration-prealable/"><b>Plans pour vos démarches</b><small>Façades et toiture à l'échelle, pour votre déclaration de travaux.</small><i>façades · toiture</i></a><a class="odn-svc" href="/nettoyage-drone/"><b>Démoussage de toiture</b><small>Par drone et à la perche, depuis le sol.</small><i>certifié Certibiocide</i></a><a class="odn-feat" href="/particuliers/"><img src="/apercu_maison_3d.webp" alt="Aperçu du modèle 3D de la maison témoin" loading="lazy" width="320" height="120"><span><b>Nouveau</b>Votre toiture en 3D, sans monter sur le toit</span></a></div></div></li>
       <li class="odn-dd"><button type="button" aria-haspopup="true">Journal<i class="odn-chev"></i></button>
         <div class="odn-panel odn-jour"><div class="odn-grid"><a class="odn-art" href="/journal/inspection-batiments-agricoles-drone/"><img src="/stab_vue.webp" alt="" loading="lazy" width="320" height="180"><i>Inspection · 19 nov. 2026</i><b>Inspecter des bâtiments agricoles : une stabulation du Comminges</b></a><a class="odn-art" href="/journal/inspection-toiture-drone-rapport-leucate/"><img src="/leu_vue3d.webp" alt="" loading="lazy" width="320" height="180"><i>Inspection · 17 nov. 2026</i><b>Inspection de toitures avec rapport : une résidence à Leucate</b></a><a class="odn-art" href="/journal/orthophoto-facade-drone/"><img src="/bonnefont_ortho_est_vue.webp" alt="" loading="lazy" width="320" height="180"><i>Photogrammétrie · 14 nov. 2026</i><b>Orthophoto de façade : comment on obtient 2 mm par pixel</b></a><div class="odn-side"><a class="odn-real" href="/realisations/abbaye-de-bonnefont/"><i>Réalisation</i><b>Abbaye de Bonnefont</b><small>Relevé 3D d'un monument historique</small></a><a class="odn-more" href="/journal/">Tous les articles</a><a class="odn-more" href="/realisations/">Toutes les réalisations</a></div></div></div></li>
       <li class="odn-dd"><button type="button" aria-haspopup="true">À propos<i class="odn-chev"></i></button>
@@ -206,16 +216,16 @@
 
   <section class="hero">
     <p class="hero-eyebrow">Particuliers · Comminges et Haute-Garonne</p>
-    <h1>Votre maison en 3D<br /><span>Mesurez et vérifiez votre toiture sans monter dessus</span></h1>
-    <p class="hero-sub">Je viens chez vous avec mon drone et je scanne votre maison en une seule visite. Vous recevez ensuite un lien vers le modèle 3D de votre maison : depuis votre ordinateur ou votre téléphone, vous mesurez vous-même votre toiture et vous regardez de près les tuiles, les chéneaux, la cheminée ou les fenêtres de toit.</p>
-    <div class="hero-badges"><span class="badge">Une seule visite</span><span class="badge">Modèle 3D en ligne</span><span class="badge">Personne sur le toit</span></div>
+    <h1>Votre maison en 3D<br /><span>Votre toiture mesurée et inspectée, sans monter dessus</span></h1>
+    <p class="hero-sub">Un seul interlocuteur, du vol à la livraison. Mon drone photographie votre maison sous tous les angles, j'en fais un modèle 3D à l'échelle réelle, et vous l'ouvrez dans votre navigateur pour mesurer et inspecter votre toiture vous-même.</p>
+    <div class="hero-badges"><span class="badge">Un seul interlocuteur</span><span class="badge">Environ 300 photos</span><span class="badge">Modèle 3D en ligne</span><span class="badge">Personne sur le toit</span></div>
     <div class="hero-cta">
       <a href="/#contact" class="btn-primary">Demander un devis</a>
       <a href="tel:0759654934" class="btn-secondary">07 59 65 49 34</a>
     </div>
   </section>
   <div class="m3d-wrap"><div class="m3d" data-src="/maison.bin"></div></div>
-  <script src="/maison3d.js" defer></script>
+  <script src="/maison3d.js?v=20261203a" defer></script>
 
 
   <div class="divider"></div>
@@ -223,12 +233,12 @@
   <section class="m-light">
     <div class="container">
       <p class="section-label">Comment ça se passe</p>
-      <h2 class="section-title">Quatre étapes, et vous avez<br />votre maison en 3D</h2>
+      <h2 class="section-title">Du relevé par drone<br />à votre maison en ligne</h2>
       <div class="cards-grid g4">
-        <div class="card"><p class="card-num">01</p><h3>On en parle</h3><p>Au téléphone, vous me dites où se trouve la maison et ce que vous voulez savoir : des mesures, l'état de la toiture, ou les deux.</p></div>
-        <div class="card"><p class="card-num">02</p><h3>Je viens faire le vol</h3><p>Le drone fait le tour de la maison et prend plusieurs centaines de photos, de haut et de biais. Personne ne monte sur le toit.</p></div>
-        <div class="card"><p class="card-num">03</p><h3>Je calcule le modèle</h3><p>Au bureau, j'assemble les photos avec mon logiciel de photogrammétrie pour reconstruire la maison en 3D, à l'échelle réelle.</p></div>
-        <div class="card"><p class="card-num">04</p><h3>Vous recevez votre lien</h3><p>Vous ouvrez votre maison en 3D dans votre navigateur, sans rien installer, et vous la faites tourner comme vous voulez.</p></div>
+        <div class="card"><p class="card-num">01</p><h3>Votre projet</h3><p>Vous m'expliquez ce dont vous avez besoin : connaître la surface de votre toit, vérifier son état, préparer des travaux ou une déclaration en mairie. Je vous envoie un devis.</p></div>
+        <div class="card"><p class="card-num">02</p><h3>Le relevé par drone</h3><p>Je viens sur place. Le drone survole la maison et prend environ 300 photos, à la verticale et en oblique. Personne ne monte sur le toit.</p></div>
+        <div class="card"><p class="card-num">03</p><h3>La modélisation 3D</h3><p>Au bureau, je traite les photos par photogrammétrie. J'obtiens une copie fidèle de votre maison en 3D, à l'échelle réelle.</p></div>
+        <div class="card"><p class="card-num">04</p><h3>La livraison</h3><p>Vous recevez un lien personnel. Votre maison s'ouvre dans votre navigateur, sur ordinateur, tablette ou téléphone, sans rien installer.</p></div>
       </div>
     </div>
   </section>
@@ -237,8 +247,8 @@
 
   <section class="m-dark">
     <div class="container">
-      <p class="section-label">Ce que vous pouvez faire</p>
-      <h2 class="section-title">Mesurer et regarder,<br />comme si vous étiez sur le toit</h2>
+      <p class="section-label">Dans votre navigateur</p>
+      <h2 class="section-title">Mesurer et inspecter,<br />comme si vous étiez sur le toit</h2>
       <div class="pm">
         <figure class="pm-fig">
           <img src="/net_c_ap.webp" alt="Toiture en tuiles vue de dessus, avec un exemple de prise de mesure" width="1600" height="900" loading="lazy">
@@ -248,12 +258,12 @@
             <circle cx="152" cy="706" r="10" fill="#2dd4bf"/><circle cx="1478" cy="706" r="10" fill="#2dd4bf"/>
           </svg>
           <span class="pm-tag t1">Longueur</span><span class="pm-tag t2">Surface d'un pan</span>
-          <figcaption>Illustration : sur le modèle, on clique d'un point à l'autre pour mesurer une longueur, ou on entoure un pan de toit pour avoir sa surface.</figcaption>
+          <figcaption>Illustration : sur le modèle, on clique d'un point à l'autre pour mesurer une longueur, ou on entoure un pan de toit pour obtenir sa surface.</figcaption>
         </figure>
         <ul class="pm-list">
-          <li><b>Mesurer une longueur</b>un faîtage, une gouttière, une rive, la largeur d'une façade.</li>
-          <li><b>Mesurer une surface</b>chaque pan de toiture, pour comparer les devis de couvreurs ou prévoir des panneaux solaires.</li>
-          <li><b>Regarder l'état de près</b>tuiles cassées ou déplacées, mousse, chéneaux, cheminée, fenêtres de toit.</li>
+          <li><b>Mesurer une longueur</b>une gouttière, un faîtage, une rive, la largeur d'une façade.</li>
+          <li><b>Mesurer une surface</b>chaque pan de toiture, pente comprise.</li>
+          <li><b>Inspecter de près</b>tuiles cassées ou déplacées, gouttières encombrées, mousse, abords de la cheminée : de quoi repérer l'origine possible d'une fuite.</li>
           <li><b>Garder une trace</b>l'état de votre maison à une date donnée, utile après une tempête ou avant une vente.</li>
         </ul>
       </div>
@@ -264,15 +274,16 @@
 
   <section id="forfaits" class="m-light">
     <div class="container">
-      <p class="section-label">Les forfaits</p>
-      <h2 class="section-title">Trois formules,<br />selon ce dont vous avez besoin</h2>
-      <p class="section-intro">Le prix dépend de la taille de la maison et de la formule. Appelez-moi ou envoyez une demande : le devis est gratuit.</p>
+      <p class="section-label">Les formules</p>
+      <h2 class="section-title">Trois formules,<br />selon votre projet</h2>
+      <p class="section-intro">Le prix dépend de la taille de la maison et de la formule choisie. Appelez-moi ou envoyez une demande : le devis est gratuit.</p>
       <div class="cards-grid pf3">
-        <div class="card" id="maison-3d"><p class="card-num">FORMULE 1</p><h3>Ma maison en 3D</h3><p>Pour mesurer et regarder vous-même.</p><ul class="pf-ul"><li>Le vol de drone chez vous</li><li>Le modèle 3D de votre maison</li><li>Un lien pour l'ouvrir dans votre navigateur</li><li>Les outils de mesure : longueurs, surfaces, hauteurs</li></ul></div>
-        <div class="card" id="mesures"><p class="card-num">FORMULE 2</p><h3>Mesures de la maison</h3><p>Je prends les mesures pour vous.</p><ul class="pf-ul"><li>Tout ce qu'il y a dans la formule 1</li><li>Les surfaces de chaque pan de toiture</li><li>Les longueurs : faîtages, rives, gouttières</li><li>Les dimensions des façades et les hauteurs</li><li>Un document clair, prêt à donner à un couvreur, un dessinateur ou un architecte</li></ul></div>
-        <div class="card" id="bilan"><p class="card-num">FORMULE 3</p><h3>Bilan de la toiture</h3><p>Je passe toute la toiture en revue.</p><ul class="pf-ul"><li>Tout ce qu'il y a dans la formule 1</li><li>Chaque défaut repéré, numéroté et photographié</li><li>Situé sur une vue de la toiture</li><li>Classé du plus urgent au moins urgent</li><li>Un rapport en PDF</li></ul></div>
+        <div class="card"><p class="card-num">FORMULE 1</p><h3>Votre maison en 3D</h3><p>Vous mesurez et vous inspectez vous-même.</p><ul class="pf-ul"><li>Le relevé par drone, environ 300 photos</li><li>La modélisation 3D de votre maison</li><li>Un lien personnel pour l'ouvrir dans votre navigateur</li><li>Les outils de mesure : longueurs, surfaces, hauteurs</li><li>Une prise en main expliquée, en quelques minutes</li></ul></div>
+        <div class="card"><p class="card-num">FORMULE 2</p><h3>Métré et inspection de toiture</h3><p>Je mesure et j'inspecte pour vous.</p><ul class="pf-ul"><li>Tout le contenu de la formule 1</li><li>Le métré complet : surface de chaque pan, faîtages, rives, gouttières</li><li>Un plan de toiture coté</li><li>Un rapport d'inspection détaillé : tuiles, faîtages, chéneaux, gouttières, étanchéité autour de la cheminée et des fenêtres de toit</li><li>Chaque défaut photographié, situé sur le plan et classé par urgence</li></ul></div>
+        <div class="card"><p class="card-num">FORMULE 3</p><h3>Plans pour vos démarches</h3><p>Pour votre déclaration préalable de travaux.</p><ul class="pf-ul"><li>Tout le contenu de la formule 1</li><li>Le plan de chaque façade, au trait : nord, sud, est, ouest</li><li>Le plan de la toiture vue de dessus</li><li>À l'échelle et cotées : hauteurs, largeurs, ouvertures</li><li>En PDF, prêtes à imprimer</li></ul><p class="pl-more"><a href="/plans-declaration-prealable/" style="color:var(--teal-light)">Plans pour déclaration préalable : en savoir plus</a></p></div>
       </div>
-      <div class="block-info"><p>Le bilan de toiture recense ce qui se voit depuis le drone : tuiles, faîtages, chéneaux, cheminée, mousses. Ce n'est pas une expertise de couvreur, et je ne fais pas les réparations. Il vous permet de savoir où en est votre toit et de demander des devis précis.</p></div>
+      <div class="block-info"><p>Le rapport d'inspection porte sur ce qui se voit depuis le drone. Ce n'est pas une expertise de couvreur, et je ne fais pas les réparations : il vous permet de savoir où en est votre toit et de demander des devis précis. Les plans de la formule 3 montrent votre maison telle qu'elle est aujourd'hui. Le dessin de votre projet (la nouvelle fenêtre, la véranda) reste à faire par vous, votre artisan ou un dessinateur.</p></div>
+      <div class="pf-plan"><p class="pf-plan-t">Exemples de plans</p><input type="radio" name="pfp" id="pfp-toiture" checked><label for="pfp-toiture">Toiture</label><input type="radio" name="pfp" id="pfp-sud"><label for="pfp-sud">Façade sud</label><input type="radio" name="pfp" id="pfp-nord"><label for="pfp-nord">Façade nord</label><input type="radio" name="pfp" id="pfp-est"><label for="pfp-est">Façade est</label><input type="radio" name="pfp" id="pfp-ouest"><label for="pfp-ouest">Façade ouest</label><div class="pf-plan-v"><figure class="pfp-toiture"><a href="/plan_toiture.svg" target="_blank" rel="noopener"><img src="/plan_toiture.svg" alt="Exemple de plan de toiture coté, vu de dessus, dessiné à partir du modèle 3D d'une maison" width="900" height="1008" loading="lazy"></a></figure><figure class="pfp-sud"><a href="/plan_facade_sud.svg" target="_blank" rel="noopener"><img src="/plan_facade_sud.svg" alt="Exemple de plan de la façade sud, dessiné à partir du modèle 3D d'une maison" width="1250" height="410" loading="lazy"></a></figure><figure class="pfp-nord"><a href="/plan_facade_nord.svg" target="_blank" rel="noopener"><img src="/plan_facade_nord.svg" alt="Exemple de plan de la façade nord, dessiné à partir du modèle 3D d'une maison" width="1250" height="410" loading="lazy"></a></figure><figure class="pfp-est"><a href="/plan_facade_est.svg" target="_blank" rel="noopener"><img src="/plan_facade_est.svg" alt="Exemple de plan de la façade est, dessiné à partir du modèle 3D d'une maison" width="1250" height="410" loading="lazy"></a></figure><figure class="pfp-ouest"><a href="/plan_facade_ouest.svg" target="_blank" rel="noopener"><img src="/plan_facade_ouest.svg" alt="Exemple de plan de la façade ouest, dessiné à partir du modèle 3D d'une maison" width="1250" height="410" loading="lazy"></a></figure></div><p class="pf-plan-c">Plans simplifiés de la maison témoin, dessinés à partir de son modèle 3D. Toitures, pentes, hauteurs et longueurs sont mesurées sur le modèle. Touchez un plan pour l'ouvrir en grand.</p></div>
     </div>
   </section>
 
@@ -281,12 +292,12 @@
   <section class="m-dark">
     <div class="container">
       <p class="section-label">À quoi ça sert</p>
-      <h2 class="section-title">Des situations où ça aide vraiment</h2>
+      <h2 class="section-title">Maîtriser votre projet,<br />chiffres en main</h2>
       <div class="cards-grid g4">
-        <div class="card"><h3>Comparer des devis</h3><p>Avec la vraie surface de votre toit, vous vérifiez que les devis de couvreurs ou de démoussage portent sur les bons mètres carrés.</p></div>
-        <div class="card"><h3>Préparer des travaux</h3><p>Une extension, une isolation, des panneaux solaires : les mesures aident à préparer vos plans, ou à les donner à votre dessinateur ou architecte.</p></div>
-        <div class="card"><h3>Après une tempête</h3><p>Vous voyez tout de suite si des tuiles ont bougé, sans monter sur le toit et sans attendre un couvreur.</p></div>
-        <div class="card"><h3>Avant d'acheter ou de vendre</h3><p>Un état de la toiture à une date donnée, avec des images, pour discuter sur du concret.</p></div>
+        <div class="card"><h3>Préparer des travaux de toiture</h3><p>Réfection, isolation, écran sous toiture, panneaux solaires : vous connaissez la surface exacte de chaque pan avant de demander les devis.</p></div>
+        <div class="card"><h3>Comparer les devis</h3><p>Avec les vraies mesures, vous vérifiez que chaque artisan chiffre les mêmes mètres carrés et vous comparez en toute connaissance de cause.</p></div>
+        <div class="card"><h3>Déclarer vos travaux en mairie</h3><p>Nouvelle fenêtre, véranda, terrasse : vous avez les plans de vos façades et de votre toiture dans leur état actuel, la base de votre dossier.</p></div>
+        <div class="card"><h3>Garder une trace</h3><p>Après une tempête ou avant une vente, l'état de votre toiture à une date donnée, en images, pour discuter sur du concret.</p></div>
       </div>
     </div>
   </section>
@@ -310,10 +321,11 @@
     <div class="container">
       <p class="section-label">Questions</p>
       <h2 class="section-title">Vos questions</h2>
-      <details class="pf"><summary><h3>Faut-il que je sois présent pendant le vol ?</h3></summary><p>C'est mieux, au moins au début, pour qu'on fasse le tour de la maison ensemble et que vous me disiez ce qui vous inquiète. Le vol lui-même ne vous demande rien.</p></details>
-      <details class="pf"><summary><h3>Et mes voisins ?</h3></summary><p>Je règle le vol sur votre maison et votre terrain. Le drone est déclaré et je suis télépilote certifié. Si un voisin pose une question, je lui explique ce que je fais.</p></details>
+      <details class="pf"><summary><h3>Faut-il que je sois présent pendant le vol ?</h3></summary><p>C'est préférable, au moins au début : on fait le tour de la maison ensemble et vous me montrez ce qui vous inquiète. Le vol lui-même ne vous demande rien.</p></details>
+      <details class="pf"><summary><h3>Et mes voisins ?</h3></summary><p>Le vol est préparé pour votre maison et votre terrain. Le drone est déclaré et je suis télépilote certifié. Si un voisin pose une question, je lui explique ce que je fais.</p></details>
       <details class="pf"><summary><h3>Est-ce que je dois installer un logiciel ?</h3></summary><p>Non. Le modèle s'ouvre dans votre navigateur, sur ordinateur, tablette ou téléphone. Je vous montre comment prendre une mesure en quelques minutes.</p></details>
-      <details class="pf"><summary><h3>Les mesures sont-elles précises ?</h3></summary><p>Le modèle est à l'échelle réelle. La précision dépend de la maison et des conditions de vol ; elle convient pour estimer des surfaces, comparer des devis et préparer des travaux. Pour un plan officiel, votre dessinateur ou votre géomètre s'appuiera sur ces mesures et fera ses propres vérifications.</p></details>
+      <details class="pf"><summary><h3>Les mesures sont-elles précises ?</h3></summary><p>Le modèle est à l'échelle réelle. La précision dépend de la maison et des conditions de vol ; elle convient pour connaître des surfaces, comparer des devis et préparer des travaux. Pour un plan officiel, votre géomètre ou votre dessinateur s'appuiera sur ces mesures et fera ses propres vérifications.</p></details>
+      <details class="pf"><summary><h3>Vos plans suffisent-ils pour ma déclaration préalable ?</h3></summary><p>Quand vos travaux modifient une façade ou la toiture, la mairie demande les plans de l'état actuel et de l'état futur. Je vous fournis l'état actuel, à l'échelle et coté. L'état futur, avec votre projet dessiné, se fait à partir de ces plans. Chaque mairie a ses habitudes : demandez au service urbanisme le format attendu.</p></details>
       <details class="pf"><summary><h3>Et s'il pleut ou s'il y a du vent ?</h3></summary><p>Je ne vole pas sous la pluie ni par grand vent. On décale simplement le rendez-vous.</p></details>
     </div>
   </section>
@@ -323,8 +335,8 @@
   <section class="m-color">
     <div class="container">
       <div class="contact-block">
-        <h2>Votre maison en 3D ?</h2>
-        <p>Dites-moi où se trouve la maison et ce que vous voulez savoir. Je vous rappelle avec un devis gratuit.</p>
+        <h2>Un projet pour votre maison ?</h2>
+        <p>Dites-moi où se trouve la maison et ce dont vous avez besoin : mesures, inspection ou plans. Je vous réponds avec un devis gratuit.</p>
         <div class="hero-cta">
           <a href="tel:0759654934" class="btn-primary">07 59 65 49 34</a>
           <a href="/#contact" class="btn-secondary">Formulaire de contact</a>
@@ -337,13 +349,13 @@
 <footer class="odf">
   <div class="odf-in">
     <div class="odf-id"><a href="/" class="odf-logo">ORIZON<span>DRONE</span></a><p>Photogrammétrie, inspection et nettoyage par drone. Thomas Lécussan, télépilote basé à Boussens (31).</p><a class="odf-tel" href="tel:0759654934">07 59 65 49 34</a><a class="odf-mail" href="mailto:orizondrone@gmail.com">orizondrone@gmail.com</a><a class="odf-cta" href="/#contact">Demander un devis</a><a class="odf-aop" href="/a-propos/"><img src="/aop_blanc.png" alt="" width="40" height="40" loading="lazy"><span>Membre fondateur d'AOP-Drones</span></a></div>
-    <div class="odf-col"><h2>Professionnels</h2><ul><li><a href="/photogrammetrie-drone/">Photogrammétrie et 3D</a></li><li><a href="/inspection-drone/">Inspection</a></li><li><a href="/nettoyage-drone/">Nettoyage et démoussage</a></li><li><a href="/captation-aerienne/">Photo et vidéo aérienne</a></li></ul><h2 class="odf-h2b">Particuliers</h2><ul><li><a href="/particuliers/">Votre maison en 3D</a></li><li><a href="/particuliers/#bilan">Bilan de toiture</a></li></ul></div>
+    <div class="odf-col"><h2>Professionnels</h2><ul><li><a href="/photogrammetrie-drone/">Photogrammétrie et 3D</a></li><li><a href="/inspection-drone/">Inspection</a></li><li><a href="/nettoyage-drone/">Nettoyage et démoussage</a></li><li><a href="/captation-aerienne/">Photo et vidéo aérienne</a></li></ul><h2 class="odf-h2b">Particuliers</h2><ul><li><a href="/particuliers/">Votre maison en 3D</a></li><li><a href="/particuliers/">Métré et inspection</a></li><li><a href="/plans-declaration-prealable/">Plans pour déclaration préalable</a></li></ul></div>
     <div class="odf-col odf-zone"><h2>Zone d'intervention</h2><p>Comminges et Haute-Garonne, environ 40 km autour de Boussens, et plus loin sur demande.</p><ul><li><a href="/cazeres/">Cazères<span>10 km</span></a></li><li><a href="/saint-gaudens/">Saint-Gaudens<span>25 km</span></a></li><li><a href="/carbonne/">Carbonne<span>30 km</span></a></li><li><a href="/montrejeau/">Montréjeau<span>35 km</span></a></li><li><a href="/saint-girons/">Saint-Girons<span>40 km</span></a></li><li><a href="/muret/">Muret<span>45 km</span></a></li><li><a href="/luchon/">Luchon<span>70 km</span></a></li><li><a href="/foix/">Foix<span>75 km</span></a></li></ul></div>
     <div class="odf-col"><h2>OrizonDrone</h2><ul><li><a href="/realisations/">Réalisations</a></li><li><a href="/journal/">Journal</a></li><li><a href="/faq/">Questions fréquentes</a></li><li><a href="/a-propos/">À propos</a></li></ul></div>
   </div>
   <div class="odf-bot"><p>© 2026 OrizonDrone · Thomas Lécussan · Boussens, Haute-Garonne (31)</p><div><a href="https://maps.app.goo.gl/aN3R9VPxpdG8Y1Qp6" rel="noopener">Avis Google</a><a href="https://www.linkedin.com/company/146677976/" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/profile.php?id=61564892135851" rel="noopener">Facebook</a><a href="/legal/">Informations légales</a><a href="/mentions-legales/">Mentions légales</a><a href="/cgv/">CGV</a><a href="/politique-confidentialite/">Confidentialité</a><a href="/cookies/">Cookies</a></div></div>
 </footer>
 
-<script src="/menu.js" defer></script>
+<script src="/menu.js?v=20261203a" defer></script>
 </body>
 </html>
