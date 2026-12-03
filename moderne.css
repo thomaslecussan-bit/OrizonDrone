@@ -223,3 +223,4 @@ footer.odf .odf-h2b{margin-top:1.6rem!important}
 .pp-3d{min-width:0}
 @media(min-width:861px){.pp-in:has(.pp-3d){grid-template-columns:minmax(0,.85fr) minmax(0,1.25fr)}}
 @media(max-width:560px){.m3d-res{display:none}.m3d-bub{font-size:.74rem;padding:.22rem .5rem}.m3d-bub small{font-size:.6rem}.m3d-bub.big{font-size:.84rem}.m3d-ready{font-size:.85rem;padding:.5rem .9rem}.m3d-count{font-size:.72rem}}
+.pf3+.block-info{margin-top:1.5rem}
