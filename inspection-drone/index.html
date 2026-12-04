@@ -176,6 +176,47 @@
     </figure>
   </div>
 
+  <div class="gal-wrap">
+    <div class="gal-head">
+      <p class="section-label">Réalisations</p>
+      <h2 class="section-title">Ouvrages et sites inspectés</h2>
+      <p>Ponts, sites industriels, toitures et réseaux : chaque inspection donne un modèle 3D complet, que l'on parcourt à l'écran. Cliquez pour agrandir.</p>
+    </div>
+    <div class="gal">
+      <a href="/pg_pont.webp" data-cap="Pont routier : modèle 3D de l'ouvrage et de ses abords"><img src="/pg_pont_m.webp" alt="Pont routier : modèle 3D de l'ouvrage et de ses abords, inspection par drone" width="800" height="450" loading="lazy"><span>Pont routier</span></a>
+      <a href="/insp_pont_1.webp" data-cap="Sous le tablier : béton éclaté et armatures apparentes en rive"><img src="/insp_pont_1_m.webp" alt="Sous le tablier : béton éclaté et armatures apparentes en rive, inspection par drone" width="800" height="450" loading="lazy"><span>Sous le tablier</span></a>
+      <a href="/insp_pont_4.webp" data-cap="Arc et tablier au-dessus de la rivière : coulures et lichens"><img src="/insp_pont_4_m.webp" alt="Arc et tablier au-dessus de la rivière : coulures et lichens, inspection par drone" width="800" height="450" loading="lazy"><span>Arc et tablier au-dessus de la rivière</span></a>
+      <a href="/insp_pont_3.webp" data-cap="Palées et contreventement, mousses sur les maçonneries"><img src="/insp_pont_3_m.webp" alt="Palées et contreventement, mousses sur les maçonneries, inspection par drone" width="800" height="450" loading="lazy"><span>Palées et contreventement, mousses sur les maçonneries</span></a>
+      <a href="/insp_pont_5.webp" data-cap="Culée et piles : traces d'écoulement sur le béton"><img src="/insp_pont_5_m.webp" alt="Culée et piles : traces d'écoulement sur le béton, inspection par drone" width="800" height="450" loading="lazy"><span>Culée et piles</span></a>
+      <a href="/pg_indus.webp" data-cap="Site industriel : cuves, passerelles et toitures relevées en 3D"><img src="/pg_indus_m.webp" alt="Site industriel : cuves, passerelles et toitures relevées en 3D, inspection par drone" width="800" height="450" loading="lazy"><span>Site industriel</span></a>
+      <a href="/pg_leu1.webp" data-cap="Résidence à Leucate : inspection des toitures, vue de dessus"><img src="/pg_leu1_m.webp" alt="Résidence à Leucate : inspection des toitures, vue de dessus, inspection par drone" width="800" height="450" loading="lazy"><span>Résidence à Leucate</span></a>
+      <a href="/pg_ligne.webp" data-cap="Ligne électrique en forêt : tracé et végétation autour de la ligne"><img src="/pg_ligne_m.webp" alt="Ligne électrique en forêt : tracé et végétation autour de la ligne, inspection par drone" width="800" height="450" loading="lazy"><span>Ligne électrique en forêt</span></a>
+
+    </div>
+  </div>
+  <dialog class="gal-lb" id="gal-lb" aria-label="Photo agrandie">
+    <figure class="gal-fig"><img alt=""><figcaption><span class="gal-cap"></span><span class="gal-num"></span></figcaption></figure>
+    <button type="button" class="gal-x" aria-label="Fermer">&times;</button>
+    <button type="button" class="gal-p" aria-label="Photo précédente">&#8249;</button>
+    <button type="button" class="gal-n" aria-label="Photo suivante">&#8250;</button>
+  </dialog>
+  <script>
+  {
+    const lb=document.getElementById('gal-lb'),im=lb.querySelector('img'),cap=lb.querySelector('.gal-cap'),num=lb.querySelector('.gal-num'),items=[...document.querySelectorAll('.gal a')];let k=0;
+    const show=i=>{k=(i+items.length)%items.length;const a=items[k];im.src=a.getAttribute('href');im.alt=a.querySelector('img').alt;cap.textContent=a.dataset.cap;num.textContent=(k+1)+' / '+items.length;im.classList.remove('in');void im.offsetWidth;im.classList.add('in');};
+    items.forEach((a,i)=>a.addEventListener('click',e=>{e.preventDefault();show(i);lb.showModal();document.documentElement.style.overflow='hidden';}));
+    lb.addEventListener('close',()=>{document.documentElement.style.overflow='';});
+    lb.querySelector('.gal-x').addEventListener('click',()=>lb.close());
+    lb.querySelector('.gal-p').addEventListener('click',()=>show(k-1));
+    lb.querySelector('.gal-n').addEventListener('click',()=>show(k+1));
+    lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('gal-fig'))lb.close();});
+    lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')show(k-1);if(e.key==='ArrowRight')show(k+1);});
+    let x0=null;lb.addEventListener('touchstart',e=>{x0=e.touches[0].clientX},{passive:true});
+    lb.addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>50)show(d<0?k+1:k-1);x0=null;});
+  }
+  </script>
+
+
 
   <div class="divider"></div>
 
