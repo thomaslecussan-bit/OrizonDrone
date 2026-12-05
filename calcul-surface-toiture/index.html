@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculer la surface de sa toiture : méthode et calculateur gratuit | OrizonDrone</title>
+  <meta name="description" content="Comment mesurer la surface de votre toiture : surface au sol, pente, débords. Calculateur gratuit en ligne, tableau des coefficients de pente et mesure précise par drone en Haute-Garonne." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.orizondrone.fr/calcul-surface-toiture/" />
+  <meta property="og:title" content="Calculer la surface de sa toiture : méthode et calculateur gratuit | OrizonDrone" />
+  <meta property="og:description" content="Comment mesurer la surface de votre toiture : surface au sol, pente, débords. Calculateur gratuit en ligne, tableau des coefficients de pente et mesure précise par drone en Haute-Garonne." />
+  <meta property="og:url" content="https://www.orizondrone.fr/calcul-surface-toiture/" />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.orizondrone.fr/calcul-surface-toiture/",
+   "name": "Calculer la surface de sa toiture",
+   "description": "Comment mesurer la surface de votre toiture : surface au sol, pente, débords. Calculateur gratuit en ligne, tableau des coefficients de pente et mesure précise par drone en Haute-Garonne.",
+   "url": "https://www.orizondrone.fr/calcul-surface-toiture/",
+   "inLanguage": "fr-FR",
+   "isPartOf": {
+    "@type": "WebSite",
+    "url": "https://www.orizondrone.fr/",
+    "name": "OrizonDrone"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Comment calculer la surface d'un toit ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On mesure la surface au sol couverte par le toit, débords compris, puis on la multiplie par un coefficient qui dépend de la pente. Pour une pente de 30 %, le coefficient est d'environ 1,04 ; pour 60 %, d'environ 1,17 ; pour 100 % (45°), d'environ 1,41."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "La surface de la maison est-elle la même que celle du toit ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Non. La surface habitable ou la surface au sol ne tient compte ni de la pente, ni des débords, ni des annexes couvertes. Le toit est presque toujours plus grand que la surface au sol de la maison."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Comment connaître la pente de son toit ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Avec une application d'inclinomètre posée sur un chevron dans les combles, ou en mesurant la hauteur entre l'égout et le faîtage et la largeur du pan. La pente en pourcentage est la hauteur divisée par la longueur horizontale, multipliée par 100."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Le calcul est-il assez précis pour un devis ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Il donne un bon ordre de grandeur pour un toit simple. Pour un toit à plusieurs pentes, avec des lucarnes, des noues ou des annexes, l'écart peut devenir important. Une mesure pan par pan, par drone ou par un couvreur, reste nécessaire avant de commander des matériaux."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Peut-on mesurer un toit sans monter dessus ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Oui. Le relevé par drone photographie la maison sous tous les angles et reconstruit un modèle 3D à l'échelle : chaque pan est mesuré, pente comprise, sans que personne monte sur le toit."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "OrizonDrone",
+     "item": "https://www.orizondrone.fr/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Particuliers",
+     "item": "https://www.orizondrone.fr/particuliers/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Calculer la surface de sa toiture",
+     "item": "https://www.orizondrone.fr/calcul-surface-toiture/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --teal: #0F766E; --teal-light: #14B8A6; --teal-dim: #0d6b63;
+      --bg: #0a0a0a; --bg-card: #111111; --bg-card2: #161616;
+      --border: rgba(15,118,110,0.25); --text: #e5e5e5; --text-muted: #888; --white: #ffffff;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--od-text); background: var(--bg); color: var(--text); line-height: 1.6; font-size: 16px; }
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(10,10,10,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 2rem; height: 64px; display: flex; align-items: center; justify-content: space-between; }
+    .nav-logo { font-family: var(--od-sten); font-weight: 900; font-size: 1.1rem; color: var(--white); text-decoration: none; letter-spacing: 0.05em; }
+    .nav-logo span { color: var(--teal-light); }
+    .nav-links { display: flex; gap: 1.2rem; list-style: none; }
+    .nav-links a { color: var(--text-muted); text-decoration: none; font-size: 0.85rem; font-weight: 500; transition: color 0.2s; white-space: nowrap; }
+    .nav-links a:hover { color: var(--teal-light); }
+    .breadcrumb { padding: 6rem 2rem 0; max-width: 1100px; margin: 0 auto; }
+    .breadcrumb-nav { display: flex; align-items: center; gap: 0.5rem; font-size: 0.8rem; color: var(--text-muted); }
+    .breadcrumb-nav a { color: var(--text-muted); text-decoration: none; }
+    .breadcrumb-nav a:hover { color: var(--teal-light); }
+    .breadcrumb-nav span { color: var(--teal-light); }
+    .hero { min-height: 90vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 8rem 2rem 4rem; position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 50% 40%, rgba(15,118,110,0.12) 0%, transparent 70%); pointer-events: none; }
+    .hero-eyebrow { font-family: var(--od-sten); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.2em; color: var(--teal-light); text-transform: uppercase; margin-bottom: 1.5rem; }
+    .hero h1 { font-family: var(--od-sten); font-weight: 900; font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.15; color: var(--white); margin-bottom: 1.5rem; max-width: 800px; }
+    .hero h1 span { color: var(--teal-light); }
+    .hero-sub { font-size: 1.05rem; color: var(--text-muted); max-width: 620px; margin-bottom: 2.5rem; line-height: 1.75; }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin-bottom: 2.5rem; }
+    .badge { background: rgba(15,118,110,0.12); border: 1px solid var(--border); color: var(--teal-light); padding: 0.4rem 1rem; border-radius: 100px; font-size: 0.8rem; font-weight: 500; }
+    .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+    .btn-primary { background: var(--teal); color: var(--white); padding: 0.85rem 2rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: background 0.2s; }
+    .btn-primary:hover { background: var(--teal-dim); }
+    .btn-secondary { border: 1px solid var(--border); color: var(--text); padding: 0.85rem 2rem; border-radius: 6px; text-decoration: none; font-weight: 500; font-size: 0.95rem; transition: border-color 0.2s, color 0.2s; }
+    .btn-secondary:hover { border-color: var(--teal-light); color: var(--teal-light); }
+    section { padding: 5rem 2rem; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    .section-label { font-family: var(--od-sten); font-size: 0.65rem; font-weight: 700; letter-spacing: 0.2em; color: var(--teal-light); text-transform: uppercase; margin-bottom: 1rem; }
+    .section-title { font-family: var(--od-sten); font-weight: 900; font-size: clamp(1.4rem, 3vw, 2rem); color: var(--white); line-height: 1.2; margin-bottom: 1rem; }
+    .section-intro { color: var(--text-muted); max-width: 700px; line-height: 1.8; margin-bottom: 3rem; }
+    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+    .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 2rem; transition: border-color 0.2s; }
+    .card:hover { border-color: var(--teal-light); }
+    .card-num { font-family: var(--od-sten); font-size: 0.7rem; color: var(--teal-light); font-weight: 700; letter-spacing: 0.15em; margin-bottom: 1rem; }
+    .card h3 { font-size: 1rem; font-weight: 600; color: var(--white); margin-bottom: 0.75rem; }
+    .card p { color: var(--text-muted); font-size: 0.88rem; line-height: 1.65; }
+    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+    .tag { background: rgba(15,118,110,0.1); color: var(--teal-light); padding: 0.25rem 0.6rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+    .deux-col { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+    .deux-col p { color: var(--text-muted); line-height: 1.8; margin-bottom: 1rem; }
+    .liste-zones { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
+    .liste-zones li { color: var(--text); font-size: 0.9rem; padding-left: 1.25rem; position: relative; }
+    .liste-zones li::before { content: '▸'; position: absolute; left: 0; color: var(--teal-light); font-size: 0.75rem; top: 0.15em; }
+    .block-info { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 2.5rem; }
+    .livrables-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 2rem; }
+    .livrable-item { background: var(--bg-card2); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem; }
+    .livrable-item h4 { font-size: 0.9rem; font-weight: 600; color: var(--white); margin-bottom: 0.5rem; }
+    .livrable-item p { color: var(--text-muted); font-size: 0.82rem; line-height: 1.55; }
+    .zones-villes { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.75rem; margin-top: 2rem; }
+    .ville-link { background: var(--bg-card2); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.25rem; text-decoration: none; transition: border-color 0.2s, background 0.2s; }
+    .ville-link:hover { border-color: var(--teal-light); background: rgba(15,118,110,0.06); }
+    .ville-link .ville-nom { font-size: 0.9rem; font-weight: 600; color: var(--white); display: block; margin-bottom: 0.2rem; }
+    .ville-link .ville-dept { font-size: 0.75rem; color: var(--text-muted); }
+    .contact-block { background: linear-gradient(135deg, rgba(15,118,110,0.08) 0%, transparent 60%); border: 1px solid var(--border); border-radius: 12px; padding: 3.5rem; text-align: center; }
+    .contact-block h2 { font-family: var(--od-sten); font-weight: 900; font-size: clamp(1.3rem, 3vw, 1.8rem); color: var(--white); margin-bottom: 1rem; }
+    .contact-block p { color: var(--text-muted); margin-bottom: 2rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+    .contact-info { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+    .contact-info a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+    .contact-info a:hover { color: var(--teal-light); }
+    .autres-prestations { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+    .prestation-link { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.5rem; text-decoration: none; transition: border-color 0.2s; }
+    .prestation-link:hover { border-color: var(--teal-light); }
+    .prestation-link span { font-size: 0.85rem; font-weight: 600; color: var(--white); display: block; margin-bottom: 0.2rem; }
+    .prestation-link small { font-size: 0.75rem; color: var(--text-muted); }
+    .divider { height: 1px; background: var(--border); margin: 0 2rem; }
+    footer { border-top: 1px solid var(--border); padding: 2rem; text-align: center; color: var(--text-muted); font-size: 0.8rem; }
+    footer a { color: var(--teal-light); text-decoration: none; }
+    @media (max-width: 768px) { .nav-links { display: none; } .deux-col { grid-template-columns: 1fr; } .contact-block { padding: 2rem; } }
+    .def p{color:var(--text);font-size:1.05rem;line-height:1.8;margin:0}
+    .hl{border-color:var(--teal-light)}
+    .h3w{font-size:1.1rem;font-weight:600;color:var(--white);margin:.2rem 0 .6rem}
+    .block-info p{color:var(--text-muted);line-height:1.75}
+    .pst{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+    .pst li{border-top:2px solid var(--teal);padding-top:1.2rem}
+    .pst span{font-family:var(--od-sten);font-size:.75rem;color:var(--teal-light);letter-spacing:.15em}
+    .pst h3{color:var(--white);font-size:1.05rem;margin:.5rem 0}
+    .pst p{color:var(--text-muted);font-size:.9rem;line-height:1.65}
+    .more{margin-top:2rem;color:var(--text-muted)}.more a{color:var(--teal-light)}
+    .pfs{max-width:820px}
+    .pf-plan{margin:1.5rem 0 0;background:#fff;border:1px solid var(--border);border-radius:10px;padding:1.1rem}
+    .pf-plan-t{font-weight:700;color:#111;margin:0 0 .7rem;font-size:1rem}
+    .pf-plan input{position:absolute;opacity:0;pointer-events:none}
+    .pf-plan label{display:inline-block;margin:0 .35rem .5rem 0;padding:.4rem .85rem;border:1.5px solid #0F766E;border-radius:999px;color:#0F766E;font-size:.85rem;font-weight:600;cursor:pointer}
+    .pf-plan input:checked+label{background:#0F766E;color:#fff}
+    .pf-plan input:focus-visible+label{outline:2px solid #0F766E;outline-offset:2px}
+    .pf-plan-v figure{display:none;margin:.4rem 0 0}.pf-plan-v img{width:100%;height:auto;display:block}
+    .pf-plan-v .pfp-toiture img{max-width:430px;margin:0 auto}
+    #pfp-toiture:checked~.pf-plan-v .pfp-toiture,#pfp-sud:checked~.pf-plan-v .pfp-sud,#pfp-nord:checked~.pf-plan-v .pfp-nord,#pfp-est:checked~.pf-plan-v .pfp-est,#pfp-ouest:checked~.pf-plan-v .pfp-ouest{display:block}
+    .pf-plan-c{font-size:.82rem;color:#666;margin:.7rem 0 0;line-height:1.5}
+    .pf{border:1px solid var(--border);border-radius:8px;margin-bottom:.75rem;background:var(--bg-card)}
+    .pf summary{cursor:pointer;list-style:none;padding:1.15rem 3rem 1.15rem 1.5rem;position:relative}
+    .pf summary::-webkit-details-marker{display:none}
+    .pf summary::after{content:'+';position:absolute;right:1.4rem;top:1rem;color:var(--teal-light);font-size:1.3rem;transition:transform .25s}
+    .pf[open] summary::after{transform:rotate(45deg)}
+    .pf summary h3{font-size:.98rem;font-weight:600;color:var(--white);line-height:1.4}
+    .pf p{padding:0 1.5rem 1rem;color:var(--text-muted);line-height:1.75;font-size:.93rem}
+    .pf summary:focus-visible{outline:2px solid var(--teal-light);outline-offset:2px}
+    @media (max-width:900px){.pst{grid-template-columns:1fr 1fr}}
+    @media (max-width:560px){.pst{grid-template-columns:1fr}}
+    .breadcrumb-nav{position:static;height:auto;padding:0;background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;justify-content:flex-start;z-index:auto}
+</style>
+  <style>
+    .calc{background:#ffffff;color:#111111;border:1px solid #cfd5d4;border-radius:14px;padding:1.4rem;margin:1.6rem 0 0;box-shadow:0 2px 14px rgba(0,0,0,.06)}
+    .calc-mode{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin-bottom:1.1rem;font-size:.95rem;color:#111111}.calc-mode input{accent-color:#0F766E;width:18px;height:18px}.calc-mode label{display:flex;gap:.45rem;align-items:center;cursor:pointer}
+    .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem}
+    .calc-f{display:flex;flex-direction:column;gap:.35rem}.calc-f[hidden]{display:none}.calc-f label{font-size:.85rem;color:#33403e;font-weight:500}
+    .calc-f input,.calc-f select{font:inherit;font-size:1.05rem;padding:.65rem .75rem;border-radius:9px;border:1px solid #b9c2c0;background:#ffffff;color:#111111;min-height:44px;box-sizing:border-box;width:100%}
+    .calc-f select option{color:#111}.calc-in{display:flex;gap:.5rem}.calc-in input{flex:1}.calc-in select{width:auto}
+    .calc-res{margin-top:1.3rem;padding-top:1.1rem;border-top:1px solid #dfe4e3;display:flex;flex-direction:column;gap:.3rem}
+    .calc-k{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#4a5654;font-weight:600}.calc-v{font-size:2.4rem;font-weight:800;color:#0F766E;line-height:1.1}.calc-n{font-size:.88rem;color:#4a5654;line-height:1.5}
+    .coef{width:100%;max-width:520px;border-collapse:collapse;margin-top:1rem;font-size:.95rem}.coef th,.coef td{border-bottom:1px solid var(--border,#2a2f2e);padding:.55rem .7rem;text-align:right}.coef th:first-child,.coef td:first-child{text-align:left}
+  </style>
+<meta property="og:site_name" content="OrizonDrone">
+<meta property="og:image" content="https://www.orizondrone.fr/og-image.jpg">
+<meta property="og:locale" content="fr_FR">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#050606">
+<link rel="stylesheet" href="/typo.css?v=20261205a">
+<link rel="stylesheet" href="/navpc.css?v=20261205a">
+<link rel="stylesheet" href="/moderne.css?v=20261205a">
+</head>
+<body>
+
+  <nav class="odn" aria-label="Menu principal">
+  <div class="nav-in odn-in">
+    <a href="/" class="nav-logo odn-logo" aria-label="OrizonDrone, accueil">ORIZON<span>DRONE</span></a>
+    <ul class="odn-links">
+      <li class="odn-dd"><button type="button" aria-haspopup="true">Professionnels<i class="odn-chev"></i></button>
+        <div class="odn-panel "><div class="odn-grid"><a class="odn-svc" href="/photogrammetrie-drone/"><b>Photogrammétrie et 3D</b><small>Relevés 3D de bâtiments, de patrimoine et de terrains.</small><i>nuage de points · 3D · ortho</i></a><a class="odn-svc" href="/inspection-drone/"><b>Inspection</b><small>Toitures, façades et bâtiments, avec rapport sur demande.</small><i>photos · 3D · rapport</i></a><a class="odn-svc" href="/nettoyage-drone/"><b>Nettoyage et démoussage</b><small>Toitures et façades, par drone et à la perche.</small><i>certifié Certibiocide</i></a><a class="odn-svc" href="/captation-aerienne/"><b>Photo et vidéo aérienne</b><small>Chantiers, sites et bâtiments, vus du ciel.</small><i>photo · vidéo</i></a><a class="odn-feat" href="/realisations/abbaye-de-bonnefont/"><img src="/real_bonnefont.webp" alt="" loading="lazy" width="320" height="180"><span><b>Dernière réalisation</b>Abbaye de Bonnefont, relevé 3D</span></a></div></div></li>
+      <li class="odn-dd"><button type="button" aria-haspopup="true" aria-current="page">Particuliers<i class="odn-chev"></i></button>
+        <div class="odn-panel "><div class="odn-grid"><a class="odn-svc" href="/particuliers/"><b>Votre maison en 3D</b><small>Votre maison relevée par drone, à mesurer et inspecter vous-même en ligne.</small><i>modèle 3D · navigateur</i></a><a class="odn-svc" href="/particuliers/"><b>Métré et inspection de toiture</b><small>Surfaces, plan coté et rapport d'inspection détaillé.</small><i>plan · rapport PDF</i></a><a class="odn-svc" href="/plans-declaration-prealable/"><b>Plans pour vos démarches</b><small>Façades et toiture à l'échelle, pour votre déclaration de travaux.</small><i>façades · toiture</i></a><a class="odn-svc" href="/nettoyage-drone/"><b>Démoussage de toiture</b><small>Par drone et à la perche, depuis le sol.</small><i>certifié Certibiocide</i></a><a class="odn-feat" href="/particuliers/"><img src="/apercu_maison_3d.webp" alt="Aperçu du modèle 3D de la maison témoin" loading="lazy" width="320" height="120"><span><b>Nouveau</b>Votre toiture en 3D, sans monter sur le toit</span></a></div></div></li>
+      <li class="odn-dd"><button type="button" aria-haspopup="true">Journal<i class="odn-chev"></i></button>
+        <div class="odn-panel odn-jour"><div class="odn-grid"><a class="odn-art" href="/journal/inspection-pont-drone/"><img src="/insp_pont_4_m.webp" alt="" loading="lazy" width="320" height="180"><i>Inspection · 5 déc. 2026</i><b>Inspection de pont par drone : ce que le drone permet de voir</b></a><a class="odn-art" href="/journal/inspection-batiments-agricoles-drone/"><img src="/stab_vue.webp" alt="" loading="lazy" width="320" height="180"><i>Inspection · 19 nov. 2026</i><b>Inspecter des bâtiments agricoles : une stabulation du Comminges</b></a><a class="odn-art" href="/journal/inspection-toiture-drone-rapport-leucate/"><img src="/leu_vue3d.webp" alt="" loading="lazy" width="320" height="180"><i>Inspection · 17 nov. 2026</i><b>Inspection de toitures avec rapport : une résidence à Leucate</b></a><div class="odn-side"><a class="odn-real" href="/realisations/abbaye-de-bonnefont/"><i>Réalisation</i><b>Abbaye de Bonnefont</b><small>Relevé 3D d'un monument historique</small></a><a class="odn-more" href="/journal/">Tous les articles</a><a class="odn-more" href="/realisations/">Toutes les réalisations</a></div></div></div></li>
+      <li class="odn-dd"><button type="button" aria-haspopup="true">À propos<i class="odn-chev"></i></button>
+        <div class="odn-panel odn-about"><div class="odn-grid"><a class="odn-box" href="/a-propos/"><i>Qui je suis</i><b>Thomas Lécussan</b><small>Télépilote certifié, basé à Boussens. De l'informatique aux drones industriels.</small><span>Mon parcours</span></a><a class="odn-box" href="/faq/"><i>Questions fréquentes</i><ul><li>Quels fichiers vais-je recevoir ?</li><li>Combien de temps entre le vol et la livraison ?</li><li>Faut-il une autorisation pour faire voler un drone ?</li></ul><span>Toutes les réponses</span></a><div class="odn-box odn-contact"><i>Me contacter</i><a class="odn-bigtel" href="tel:0759654934">07 59 65 49 34</a><a href="mailto:orizondrone@gmail.com">orizondrone@gmail.com</a><a class="odn-cta" href="/#contact">Demander un devis</a></div></div></div></li>
+    </ul>
+    <div class="odn-right"><a class="odn-tel" href="tel:0759654934">07 59 65 49 34</a><a class="odn-cta" href="/#contact">Devis gratuit</a></div>
+  </div>
+</nav>
+
+  <section class="hero">
+    <p class="hero-eyebrow">Toiture · Guide et calculateur gratuit</p>
+    <h1>Calculer la surface<br /><span>de votre toiture</span></h1>
+    <p class="hero-sub">Avant de demander des devis pour une réfection, une isolation ou des panneaux solaires, il faut connaître la surface de son toit. Voici la méthode, un calculateur gratuit, et ses limites.</p>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="calculateur" class="m-light">
+    <div class="container">
+      <p class="section-label">Calculateur</p>
+      <h2 class="section-title">Estimez la surface<br />de votre toit</h2>
+      <p class="section-intro">Pour un toit dont tous les pans ont la même pente. Mesurez la longueur et la largeur de la maison au sol, ou utilisez la surface mesurée sur une vue aérienne.</p>
+      
+      <div class="calc" id="calc">
+        <div class="calc-mode" role="radiogroup" aria-label="Ce que vous connaissez">
+          <label><input type="radio" name="cm" value="dim" checked> Je connais la longueur et la largeur</label>
+          <label><input type="radio" name="cm" value="surf"> Je connais la surface au sol</label>
+        </div>
+        <div class="calc-grid">
+          <div class="calc-f c-dim"><label for="c-l">Longueur au sol (m)</label><input id="c-l" type="number" inputmode="decimal" min="0" step="0.1" placeholder="ex. 12"></div>
+          <div class="calc-f c-dim"><label for="c-w">Largeur au sol (m)</label><input id="c-w" type="number" inputmode="decimal" min="0" step="0.1" placeholder="ex. 9"></div>
+          <div class="calc-f c-dim"><label for="c-d">Débord de toit (cm)</label><input id="c-d" type="number" inputmode="decimal" min="0" step="5" value="40"></div>
+          <div class="calc-f c-surf" hidden><label for="c-s">Surface au sol couverte (m²)</label><input id="c-s" type="number" inputmode="decimal" min="0" step="0.5" placeholder="ex. 110"></div>
+          <div class="calc-f"><label for="c-p">Pente du toit</label><div class="calc-in"><input id="c-p" type="number" inputmode="decimal" min="0" step="1" value="35"><select id="c-u" aria-label="Unité de la pente"><option value="pc">%</option><option value="deg">degrés</option></select></div></div>
+        </div>
+        <div class="calc-res" aria-live="polite"><span class="calc-k">Surface de toiture estimée</span><span class="calc-v" id="c-out">–</span><span class="calc-n" id="c-det">Renseignez les dimensions pour voir le résultat.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="m-dark">
+    <div class="container">
+      <p class="section-label">La méthode</p>
+      <h2 class="section-title">Surface au sol,<br />pente et débords</h2>
+      <div class="cards-grid g4">
+        <div class="card"><p class="card-num">01</p><h3>La surface au sol</h3><p>Mesurez la longueur et la largeur de la zone couverte par le toit. Sur le Géoportail de l'IGN, l'outil de mesure de surface permet aussi de la relever sur la vue aérienne.</p></div>
+        <div class="card"><p class="card-num">02</p><h3>Les débords</h3><p>Le toit dépasse des murs, souvent de 30 à 60 cm. Ajoutez-les de chaque côté, sinon la surface est sous-estimée.</p></div>
+        <div class="card"><p class="card-num">03</p><h3>La pente</h3><p>Plus le toit est pentu, plus sa surface réelle dépasse la surface au sol. Mesurez-la avec un inclinomètre sur un chevron, dans les combles.</p></div>
+        <div class="card"><p class="card-num">04</p><h3>Le coefficient</h3><p>Surface au sol × coefficient de pente = surface de toiture. Le tableau ci-dessous donne les coefficients les plus courants.</p></div>
+      </div>
+      <table class="coef"><caption style="text-align:left;padding-bottom:.5rem;opacity:.8">Coefficients de pente</caption><thead><tr><th>Pente</th><th>Angle</th><th>Coefficient</th></tr></thead><tbody><tr><td>20 %</td><td>11°</td><td>1,020</td></tr><tr><td>30 %</td><td>17°</td><td>1,044</td></tr><tr><td>35 %</td><td>19°</td><td>1,059</td></tr><tr><td>40 %</td><td>22°</td><td>1,077</td></tr><tr><td>45 %</td><td>24°</td><td>1,097</td></tr><tr><td>50 %</td><td>27°</td><td>1,118</td></tr><tr><td>60 %</td><td>31°</td><td>1,166</td></tr><tr><td>70 %</td><td>35°</td><td>1,221</td></tr><tr><td>80 %</td><td>39°</td><td>1,281</td></tr><tr><td>100 %</td><td>45°</td><td>1,414</td></tr></tbody></table>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="m-light">
+    <div class="container">
+      <p class="section-label">Les limites du calcul</p>
+      <h2 class="section-title">Quand le calcul<br />ne suffit plus</h2>
+      <p class="section-intro">Le calcul est fiable pour un toit simple à deux ou quatre pans de même pente. L'écart grandit vite dans les cas suivants :</p>
+      <div class="cards-grid g4">
+        <div class="card"><h3>Pentes différentes</h3><p>Un pan principal à 35 % et un appentis à 15 % ne se calculent pas avec un seul coefficient.</p></div>
+        <div class="card"><h3>Lucarnes et noues</h3><p>Chaque lucarne, chaque noue ajoute des surfaces et des découpes que le calcul ignore.</p></div>
+        <div class="card"><h3>Annexes et auvents</h3><p>Garage, véranda, auvent, carport : autant de petits toits à mesurer à part.</p></div>
+        <div class="card"><h3>Commande de matériaux</h3><p>Pour commander des tuiles ou des panneaux, une estimation ne suffit pas : il faut les dimensions réelles de chaque pan.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="m-dark">
+    <div class="container">
+      <p class="section-label">La mesure précise</p>
+      <h2 class="section-title">Chaque pan mesuré,<br />sans monter sur le toit</h2>
+      <p class="section-intro">OrizonDrone relève votre maison par drone, environ 300 photos, et la reconstruit en 3D à l'échelle réelle. Chaque pan est mesuré, pente comprise : sur la maison témoin, 7 pans pour 229,2 m² de toiture au total. Vous recevez le métré, le plan de toiture et votre maison en 3D, consultable en ligne.</p>
+      <p class="more"><a href="/particuliers/">Voir les formules pour les particuliers</a> · <a href="/plans-declaration-prealable/">Plans pour déclaration préalable</a></p>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section id="questions" class="m-light">
+    <div class="container">
+      <p class="section-label">Questions</p>
+      <h2 class="section-title">Questions fréquentes</h2>
+      <details class="pf"><summary><h3>Comment calculer la surface d'un toit ?</h3></summary><p>On mesure la surface au sol couverte par le toit, débords compris, puis on la multiplie par un coefficient qui dépend de la pente. Pour une pente de 30 %, le coefficient est d'environ 1,04 ; pour 60 %, d'environ 1,17 ; pour 100 % (45°), d'environ 1,41.</p></details>
+      <details class="pf"><summary><h3>La surface de la maison est-elle la même que celle du toit ?</h3></summary><p>Non. La surface habitable ou la surface au sol ne tient compte ni de la pente, ni des débords, ni des annexes couvertes. Le toit est presque toujours plus grand que la surface au sol de la maison.</p></details>
+      <details class="pf"><summary><h3>Comment connaître la pente de son toit ?</h3></summary><p>Avec une application d'inclinomètre posée sur un chevron dans les combles, ou en mesurant la hauteur entre l'égout et le faîtage et la largeur du pan. La pente en pourcentage est la hauteur divisée par la longueur horizontale, multipliée par 100.</p></details>
+      <details class="pf"><summary><h3>Le calcul est-il assez précis pour un devis ?</h3></summary><p>Il donne un bon ordre de grandeur pour un toit simple. Pour un toit à plusieurs pentes, avec des lucarnes, des noues ou des annexes, l'écart peut devenir important. Une mesure pan par pan, par drone ou par un couvreur, reste nécessaire avant de commander des matériaux.</p></details>
+      <details class="pf"><summary><h3>Peut-on mesurer un toit sans monter dessus ?</h3></summary><p>Oui. Le relevé par drone photographie la maison sous tous les angles et reconstruit un modèle 3D à l'échelle : chaque pan est mesuré, pente comprise, sans que personne monte sur le toit.</p></details>
+      
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <section class="m-color">
+    <div class="container">
+      <div class="contact-block">
+        <h2>Besoin de la surface exacte ?</h2>
+        <p>Comminges et Haute-Garonne, autour de Boussens. Devis gratuit.</p>
+        <div class="hero-cta">
+          <a href="tel:0759654934" class="btn-primary">07 59 65 49 34</a>
+          <a href="/#contact" class="btn-secondary">Formulaire de contact</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<footer class="odf">
+  <div class="odf-in">
+    <div class="odf-id"><a href="/" class="odf-logo">ORIZON<span>DRONE</span></a><p>Photogrammétrie, inspection et nettoyage par drone. Thomas Lécussan, télépilote basé à Boussens (31).</p><a class="odf-tel" href="tel:0759654934">07 59 65 49 34</a><a class="odf-mail" href="mailto:orizondrone@gmail.com">orizondrone@gmail.com</a><a class="odf-cta" href="/#contact">Demander un devis</a><a class="odf-aop" href="/a-propos/"><img src="/aop_blanc.png" alt="" width="40" height="40" loading="lazy"><span>Membre fondateur d'AOP-Drones</span></a></div>
+    <div class="odf-col"><h2>Professionnels</h2><ul><li><a href="/photogrammetrie-drone/">Photogrammétrie et 3D</a></li><li><a href="/inspection-drone/">Inspection</a></li><li><a href="/nettoyage-drone/">Nettoyage et démoussage</a></li><li><a href="/captation-aerienne/">Photo et vidéo aérienne</a></li></ul><h2 class="odf-h2b">Particuliers</h2><ul><li><a href="/particuliers/">Votre maison en 3D</a></li><li><a href="/particuliers/">Métré et inspection</a></li><li><a href="/plans-declaration-prealable/">Plans pour déclaration préalable</a></li><li><a href="/calcul-surface-toiture/">Calculer la surface de son toit</a></li></ul></div>
+    <div class="odf-col odf-zone"><h2>Zone d'intervention</h2><p>Comminges et Haute-Garonne, environ 40 km autour de Boussens, et plus loin sur demande.</p><ul><li><a href="/cazeres/">Cazères<span>10 km</span></a></li><li><a href="/saint-gaudens/">Saint-Gaudens<span>25 km</span></a></li><li><a href="/carbonne/">Carbonne<span>30 km</span></a></li><li><a href="/montrejeau/">Montréjeau<span>35 km</span></a></li><li><a href="/saint-girons/">Saint-Girons<span>40 km</span></a></li><li><a href="/muret/">Muret<span>45 km</span></a></li><li><a href="/luchon/">Luchon<span>70 km</span></a></li><li><a href="/foix/">Foix<span>75 km</span></a></li></ul></div>
+    <div class="odf-col"><h2>OrizonDrone</h2><ul><li><a href="/realisations/">Réalisations</a></li><li><a href="/journal/">Journal</a></li><li><a href="/faq/">Questions fréquentes</a></li><li><a href="/a-propos/">À propos</a></li></ul></div>
+  </div>
+  <div class="odf-bot"><p>© 2026 OrizonDrone · Thomas Lécussan · Boussens, Haute-Garonne (31)</p><div><a href="https://maps.app.goo.gl/aN3R9VPxpdG8Y1Qp6" rel="noopener">Avis Google</a><a href="https://www.linkedin.com/company/146677976/" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/profile.php?id=61564892135851" rel="noopener">Facebook</a><a href="/legal/">Informations légales</a><a href="/mentions-legales/">Mentions légales</a><a href="/cgv/">CGV</a><a href="/politique-confidentialite/">Confidentialité</a><a href="/cookies/">Cookies</a></div></div>
+</footer>
+
+<script>
+(function(){var $=function(i){return document.getElementById(i)};var f=function(v){return isFinite(v)?v.toLocaleString('fr-FR',{maximumFractionDigits:1}):'–'};
+function run(){var mode=document.querySelector('input[name=cm]:checked').value;
+document.querySelectorAll('.c-dim').forEach(function(e){e.hidden=mode!=='dim'});document.querySelectorAll('.c-surf').forEach(function(e){e.hidden=mode!=='surf'});
+var p=parseFloat($('c-p').value),u=$('c-u').value,k;if(!(p>=0)){$('c-out').textContent='–';return}
+k=u==='deg'?(p>=89?NaN:1/Math.cos(p*Math.PI/180)):Math.sqrt(1+Math.pow(p/100,2));
+var s;if(mode==='dim'){var l=parseFloat($('c-l').value),w=parseFloat($('c-w').value),d=(parseFloat($('c-d').value)||0)/100;if(!(l>0&&w>0)){$('c-out').textContent='–';$('c-det').textContent='Renseignez la longueur et la largeur au sol.';return}s=(l+2*d)*(w+2*d)}
+else{s=parseFloat($('c-s').value);if(!(s>0)){$('c-out').textContent='–';$('c-det').textContent='Renseignez la surface au sol couverte par le toit.';return}}
+var r=s*k;$('c-out').textContent=f(r)+' m²';$('c-det').textContent='Surface au sol couverte '+f(s)+' m² × coefficient de pente '+k.toFixed(3).replace('.',',')+'. Estimation pour un toit de pente uniforme.'}
+document.querySelectorAll('#calc input,#calc select').forEach(function(e){e.addEventListener('input',run);e.addEventListener('change',run)});run();})();
+</script>
+<script src="/menu.js?v=20261205a" defer></script>
+</body>
+</html>
