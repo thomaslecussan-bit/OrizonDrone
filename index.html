@@ -1410,7 +1410,11 @@ if(form){
       });
       if(response.ok){
         form.style.display="none";
-        document.getElementById("formSuccess").style.display="block";
+        const ok = document.getElementById("formSuccess");
+        ok.style.display="block";
+        ok.setAttribute("tabindex","-1");
+        ok.focus({preventScroll:true});
+        ok.scrollIntoView({block:"center",behavior:"instant"});
       } else {
         const json = await response.json();
         console.error("Formspree error:", json);
