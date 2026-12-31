@@ -592,10 +592,10 @@ nav ul a:hover { color:var(--white); }
   transition:border-color .2s; outline:none; width:100%;
 }
 .field input:focus, .field select:focus, .field textarea:focus { border-color:var(--border-a); }
-.field select option { background:var(--surface2); color:var(--white); }
+.field select option, .field select optgroup { background:var(--surface2); color:var(--white); }
 .field textarea { resize:vertical; min-height:120px; }
 .form-submit {
-  background:var(--accent); color:var(--black);
+  background:var(--accent); color:#fff;
   font-family:var(--od-text); font-size:.9rem; font-weight:500;
   padding:.9rem 2rem; border:none; border-radius:2px;
   cursor:pointer; transition:all .2s; width:100%;
@@ -1353,18 +1353,29 @@ body{background:var(--z-bg)}
             </div>
           </div>
           <div class="field">
-            <label for="email">Email *</label>
-            <input type="email" id="email" name="email" placeholder="votre@email.fr" required>
+            <label for="email">Email (facultatif)</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.fr">
           </div>
           <div class="field">
             <label for="service">Service souhaité *</label>
             <select id="service" name="service" required>
               <option value="">-- Choisissez un service --</option>
-              <option value="photogrammetrie">Photogrammétrie / modèle 3D</option>
-              <option value="nuage">Nuage de points / relevé de bâtiment</option>
-              <option value="orthophoto">Orthophoto / topographie</option>
-              <option value="autre-prestation">Autre prestation (inspection, nettoyage, prises de vue)</option>
-              <option value="autre">Je ne sais pas encore</option>
+              <optgroup label="Particuliers">
+                <option value="maison-3d">Ma maison en 3D</option>
+                <option value="metre-inspection-toiture">Métré et inspection de toiture</option>
+                <option value="plans-demarches">Plans pour une déclaration de travaux</option>
+                <option value="demoussage-particulier">Démoussage de toiture</option>
+                <option value="photo-video-maison">Photo et vidéo de ma maison</option>
+              </optgroup>
+              <optgroup label="Professionnels et collectivités">
+                <option value="photogrammetrie">Photogrammétrie / modèle 3D</option>
+                <option value="nuage">Nuage de points / relevé de bâtiment</option>
+                <option value="orthophoto">Orthophoto / topographie</option>
+                <option value="inspection">Inspection de toiture, façade ou ouvrage</option>
+                <option value="nettoyage">Nettoyage et démoussage</option>
+                <option value="photo-video">Photo et vidéo aérienne</option>
+              </optgroup>
+              <option value="autre">Autre demande / je ne sais pas encore</option>
             </select>
           </div>
           <div class="field">
@@ -1372,11 +1383,11 @@ body{background:var(--z-bg)}
             <input type="text" id="commune" name="commune" placeholder="Ex : Saint-Gaudens, Cazères..." required>
           </div>
           <div class="field">
-            <label for="message">Description du projet *</label>
-            <textarea id="message" name="message" placeholder="Décrivez votre besoin en quelques mots..." required minlength="10"></textarea>
+            <label for="message">Description du projet (facultatif)</label>
+            <textarea id="message" name="message" placeholder="Décrivez votre besoin en quelques mots..."></textarea>
           </div>
           <button type="submit" class="form-submit">Envoyer ma demande</button>
-          <p class="form-note">Tous les champs sont obligatoires · Devis gratuit · Réponse rapide</p>
+          <p class="form-note">* Champs obligatoires · Devis gratuit · Réponse rapide</p>
           <p class="form-note">Vos coordonnées servent uniquement à répondre à votre demande. <a href="/politique-confidentialite/" style="text-decoration:underline">Politique de confidentialité</a></p>
         </form>
       </div>
@@ -1390,6 +1401,7 @@ if(form){
   form.addEventListener("submit", async function(e){
     e.preventDefault();
     const data = new FormData(form);
+    ["email","message"].forEach(function(c){ if(!String(data.get(c)||"").trim()) data.delete(c); });
     try {
       const response = await fetch("https://formspree.io/f/xwvzjobz", {
         method: "POST",
@@ -1430,7 +1442,7 @@ if(form){
 #fixed-contact-btn {
   position:fixed; bottom:1.5rem; right:1.5rem; z-index:999;
   display:flex; align-items:center; gap:.55rem;
-  background:var(--accent); color:var(--black);
+  background:var(--accent); color:#fff;
   font-family:var(--od-text); font-weight:700; font-size:.85rem;
   letter-spacing:.01em; white-space:nowrap;
   padding:.9rem 1.4rem; border-radius:50px; border:none;
@@ -1438,7 +1450,7 @@ if(form){
   transition:transform .2s, background .2s;
 }
 #fixed-contact-btn:hover { transform:scale(1.05); background:var(--accent-hover); }
-#fixed-contact-btn svg { width:18px; height:18px; flex-shrink:0; fill:var(--black); }
+#fixed-contact-btn svg { width:18px; height:18px; flex-shrink:0; fill:#fff; }
 @media (max-width:768px) {
   #fixed-contact-btn { width:56px; height:56px; padding:0; justify-content:center; border-radius:50%; font-size:0; gap:0; right:1rem; bottom:1rem; }
   #fixed-contact-btn svg { width:22px; height:22px; }
