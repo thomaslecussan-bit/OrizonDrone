@@ -171,132 +171,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --teal: #0F766E; --teal-light: #14B8A6; --teal-dim: #0d6b63;
-      --bg: #0a0a0a; --bg-card: #111111; --bg-card2: #161616;
-      --border: rgba(15,118,110,0.25); --text: #e5e5e5; --text-muted: #888; --white: #ffffff;
-    }
-    html { scroll-behavior: smooth; }
-    body { font-family: var(--od-text); background: var(--bg); color: var(--text); line-height: 1.6; font-size: 16px; }
-    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(10,10,10,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); padding: 0 2rem; height: 64px; display: flex; align-items: center; justify-content: space-between; }
-    .nav-logo { font-family: var(--od-sten); font-weight: 900; font-size: 1.1rem; color: var(--white); text-decoration: none; letter-spacing: 0.05em; }
-    .nav-logo span { color: var(--teal-light); }
-    .nav-links { display: flex; gap: 1.2rem; list-style: none; }
-    .nav-links a { color: var(--text-muted); text-decoration: none; font-size: 0.85rem; font-weight: 500; transition: color 0.2s; white-space: nowrap; }
-    .nav-links a:hover { color: var(--teal-light); }
-    .breadcrumb { padding: 6rem 2rem 0; max-width: 1100px; margin: 0 auto; }
-    .breadcrumb-nav { display: flex; align-items: center; gap: 0.5rem; font-size: 0.8rem; color: var(--text-muted); }
-    .breadcrumb-nav a { color: var(--text-muted); text-decoration: none; }
-    .breadcrumb-nav a:hover { color: var(--teal-light); }
-    .breadcrumb-nav span { color: var(--teal-light); }
-    .hero { min-height: 90vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 8rem 2rem 4rem; position: relative; overflow: hidden; }
-    .hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 80% 60% at 50% 40%, rgba(15,118,110,0.12) 0%, transparent 70%); pointer-events: none; }
-    .hero-eyebrow { font-family: var(--od-sten); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.2em; color: var(--teal-light); text-transform: uppercase; margin-bottom: 1.5rem; }
-    .hero h1 { font-family: var(--od-sten); font-weight: 900; font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.15; color: var(--white); margin-bottom: 1.5rem; max-width: 800px; }
-    .hero h1 span { color: var(--teal-light); }
-    .hero-sub { font-size: 1.05rem; color: var(--text-muted); max-width: 620px; margin-bottom: 2.5rem; line-height: 1.75; }
-    .hero-badges { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin-bottom: 2.5rem; }
-    .badge { background: rgba(15,118,110,0.12); border: 1px solid var(--border); color: var(--teal-light); padding: 0.4rem 1rem; border-radius: 100px; font-size: 0.8rem; font-weight: 500; }
-    .hero-cta { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
-    .btn-primary { background: var(--teal); color: var(--white); padding: 0.85rem 2rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: background 0.2s; }
-    .btn-primary:hover { background: var(--teal-dim); }
-    .btn-secondary { border: 1px solid var(--border); color: var(--text); padding: 0.85rem 2rem; border-radius: 6px; text-decoration: none; font-weight: 500; font-size: 0.95rem; transition: border-color 0.2s, color 0.2s; }
-    .btn-secondary:hover { border-color: var(--teal-light); color: var(--teal-light); }
-    section { padding: 5rem 2rem; }
-    .container { max-width: 1100px; margin: 0 auto; }
-    .section-label { font-family: var(--od-sten); font-size: 0.65rem; font-weight: 700; letter-spacing: 0.2em; color: var(--teal-light); text-transform: uppercase; margin-bottom: 1rem; }
-    .section-title { font-family: var(--od-sten); font-weight: 900; font-size: clamp(1.4rem, 3vw, 2rem); color: var(--white); line-height: 1.2; margin-bottom: 1rem; }
-    .section-intro { color: var(--text-muted); max-width: 700px; line-height: 1.8; margin-bottom: 3rem; }
-    .cards-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
-    .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 2rem; transition: border-color 0.2s; }
-    .card:hover { border-color: var(--teal-light); }
-    .card-num { font-family: var(--od-sten); font-size: 0.7rem; color: var(--teal-light); font-weight: 700; letter-spacing: 0.15em; margin-bottom: 1rem; }
-    .card h3 { font-size: 1rem; font-weight: 600; color: var(--white); margin-bottom: 0.75rem; }
-    .card p { color: var(--text-muted); font-size: 0.88rem; line-height: 1.65; }
-    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
-    .tag { background: rgba(15,118,110,0.1); color: var(--teal-light); padding: 0.25rem 0.6rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
-    .deux-col { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
-    .deux-col p { color: var(--text-muted); line-height: 1.8; margin-bottom: 1rem; }
-    .liste-zones { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
-    .liste-zones li { color: var(--text); font-size: 0.9rem; padding-left: 1.25rem; position: relative; }
-    .liste-zones li::before { content: '▸'; position: absolute; left: 0; color: var(--teal-light); font-size: 0.75rem; top: 0.15em; }
-    .block-info { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 2.5rem; }
-    .livrables-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 2rem; }
-    .livrable-item { background: var(--bg-card2); border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem; }
-    .livrable-item h4 { font-size: 0.9rem; font-weight: 600; color: var(--white); margin-bottom: 0.5rem; }
-    .livrable-item p { color: var(--text-muted); font-size: 0.82rem; line-height: 1.55; }
-    .zones-villes { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.75rem; margin-top: 2rem; }
-    .ville-link { background: var(--bg-card2); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.25rem; text-decoration: none; transition: border-color 0.2s, background 0.2s; }
-    .ville-link:hover { border-color: var(--teal-light); background: rgba(15,118,110,0.06); }
-    .ville-link .ville-nom { font-size: 0.9rem; font-weight: 600; color: var(--white); display: block; margin-bottom: 0.2rem; }
-    .ville-link .ville-dept { font-size: 0.75rem; color: var(--text-muted); }
-    .contact-block { background: linear-gradient(135deg, rgba(15,118,110,0.08) 0%, transparent 60%); border: 1px solid var(--border); border-radius: 12px; padding: 3.5rem; text-align: center; }
-    .contact-block h2 { font-family: var(--od-sten); font-weight: 900; font-size: clamp(1.3rem, 3vw, 1.8rem); color: var(--white); margin-bottom: 1rem; }
-    .contact-block p { color: var(--text-muted); margin-bottom: 2rem; max-width: 480px; margin-left: auto; margin-right: auto; }
-    .contact-info { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--border); }
-    .contact-info a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
-    .contact-info a:hover { color: var(--teal-light); }
-    .autres-prestations { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
-    .prestation-link { background: var(--bg-card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem 1.5rem; text-decoration: none; transition: border-color 0.2s; }
-    .prestation-link:hover { border-color: var(--teal-light); }
-    .prestation-link span { font-size: 0.85rem; font-weight: 600; color: var(--white); display: block; margin-bottom: 0.2rem; }
-    .prestation-link small { font-size: 0.75rem; color: var(--text-muted); }
-    .divider { height: 1px; background: var(--border); margin: 0 2rem; }
-    footer { border-top: 1px solid var(--border); padding: 2rem; text-align: center; color: var(--text-muted); font-size: 0.8rem; }
-    footer a { color: var(--teal-light); text-decoration: none; }
-    @media (max-width: 768px) { .nav-links { display: none; } .deux-col { grid-template-columns: 1fr; } .contact-block { padding: 2rem; } }
-    .pst{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;margin-bottom:2.5rem}
-    .pst li{border-top:2px solid var(--teal);padding-top:1.2rem}
-    .pst span{font-family:var(--od-sten);font-size:.75rem;color:var(--teal-light);letter-spacing:.15em}
-    .pst h3{color:var(--white);font-size:1.05rem;margin:.5rem 0}
-    .pst p{color:var(--text-muted);font-size:.9rem;line-height:1.65}
-    .cert p{color:var(--text-muted);line-height:1.75}
-    .pfs{max-width:820px}
-    .pf{border:1px solid var(--border);border-radius:8px;margin-bottom:.75rem;background:var(--bg-card)}
-    .pf summary{cursor:pointer;list-style:none;padding:1.15rem 3rem 1.15rem 1.5rem;position:relative}
-    .pf summary::-webkit-details-marker{display:none}
-    .pf summary::after{content:'+';position:absolute;right:1.4rem;top:1rem;color:var(--teal-light);font-size:1.3rem;transition:transform .25s}
-    .pf[open] summary::after{transform:rotate(45deg)}
-    .pf summary h3{font-size:.98rem;font-weight:600;color:var(--white);line-height:1.4}
-    .pf p{padding:0 1.5rem 1rem;color:var(--text-muted);line-height:1.75;font-size:.93rem}
-    .pf summary:focus-visible{outline:2px solid var(--teal-light);outline-offset:2px}
-    @media (max-width:900px){.pst{grid-template-columns:1fr 1fr}}
-    @media (max-width:560px){.pst{grid-template-columns:1fr}}
-    .breadcrumb-nav{position:static;height:auto;padding:0;background:none;border:0;backdrop-filter:none;-webkit-backdrop-filter:none;justify-content:flex-start;z-index:auto}
-
-    .hero{min-height:auto;padding-bottom:3rem}
-    .roof{position:relative;max-width:1100px;margin:0 auto;border:1px solid var(--border);border-radius:14px;overflow:hidden;background:#0a0a0a;touch-action:pan-y;user-select:none;cursor:ew-resize}
-    .roof canvas{display:block;width:100%;height:auto}
-    .roof-lbl{position:absolute;top:1rem;font:700 .65rem var(--od-sten);letter-spacing:.18em;text-transform:uppercase;padding:.45rem .8rem;border-radius:4px;background:rgba(5,6,6,.72);color:var(--white);pointer-events:none}
-    .roof-lbl.l{left:1rem;color:var(--teal-light)}.roof-lbl.r{right:1rem}
-    .roof input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
-    .roof-cap{max-width:1100px;margin:.8rem auto 0;color:var(--text-muted);font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-    .roof-wrap{padding:0 2rem 4rem}
-    .why{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
-    .why div{border-top:2px solid var(--teal);padding-top:1.1rem}
-    .why b{display:block;color:var(--white);font-size:1rem;margin-bottom:.5rem}
-    .why p{color:var(--text-muted);font-size:.9rem;line-height:1.65}
-    .tools{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
-    .tool{background:var(--bg-card);border:1px solid var(--border);border-radius:12px;padding:2.2rem;position:relative;overflow:hidden}
-    .tool svg{width:84px;height:84px;margin-bottom:1.2rem;color:var(--teal-light)}
-    .tool h3{font-family:var(--od-sten);font-size:1.05rem;color:var(--white);margin-bottom:.8rem;letter-spacing:.03em}
-    .tool p{color:var(--text-muted);line-height:1.75;font-size:.93rem;margin-bottom:1rem}
-    .tool ul{list-style:none;display:flex;flex-direction:column;gap:.45rem}
-    .tool li{color:var(--text);font-size:.88rem;padding-left:1.2rem;position:relative}
-    .tool li::before{content:'';position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:50%;background:var(--teal-light)}
-    .eng{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:start}
-    .eng p{color:var(--text-muted);line-height:1.8;margin-bottom:1rem}
-    .eng ol{list-style:none;counter-reset:e;display:flex;flex-direction:column;gap:1rem}
-    .eng ol li{counter-increment:e;background:var(--bg-card);border:1px solid var(--border);border-radius:10px;padding:1.1rem 1.2rem 1.1rem 3.4rem;position:relative;color:var(--text);font-size:.92rem;line-height:1.6}
-    .eng ol li::before{content:counter(e,decimal-leading-zero);position:absolute;left:1.1rem;top:1.15rem;font:700 .72rem var(--od-sten);color:var(--teal-light);letter-spacing:.1em}
-    .eng ol li b{color:var(--white);display:block;margin-bottom:.2rem}
-    .legal-note{margin-top:1.2rem;font-size:.8rem;color:var(--text-muted);border-left:2px solid var(--teal);padding-left:.9rem}
-    .supports{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
-    @media (max-width:900px){.why{grid-template-columns:1fr 1fr}.tools,.eng{grid-template-columns:1fr}.supports{grid-template-columns:1fr}}
-    @media (max-width:560px){.why{grid-template-columns:1fr}.roof-wrap{padding:0 1rem 3rem}section{padding:4rem 1.25rem}.tool{padding:1.6rem}}
-</style>
+  
 <meta property="og:site_name" content="OrizonDrone">
 <meta property="og:image" content="https://www.orizondrone.fr/og-image.jpg">
 <meta property="og:locale" content="fr_FR">
@@ -307,7 +182,154 @@
 <meta name="theme-color" content="#050606">
 <link rel="stylesheet" href="/typo.css?v=20261205a">
 <link rel="stylesheet" href="/navpc.css?v=20261205a">
-<link rel="stylesheet" href="/moderne.css?v=20261205a">
+  <style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--nuit:#060909;--nuit2:#0c1413;--sarcelle:#0F766E;--eau:#2DD4BF;--brume:#EEF2F1;--encre:#0b1513;--gris:#b9c3c1;--gut:clamp(1.25rem,5vw,5.5rem);--sec:clamp(5rem,11vw,10rem)}
+html{scroll-behavior:smooth}
+body{background:var(--nuit);color:#fff;font-size:1.0625rem;line-height:1.6}
+.np img{display:block;max-width:100%}
+.np h1,.np h2,.np h3,.np dt{font-family:var(--od-sten);text-wrap:balance}
+.np h2{font-size:clamp(2.1rem,5vw,4.4rem);max-width:17ch}
+.np h3,.np dt{font-size:clamp(1.25rem,1.7vw,1.55rem);font-weight:650;letter-spacing:-.02em;line-height:1.2}
+.np p,.np dd,.np li{max-width:62ch}
+.np a:focus-visible,.np summary:focus-visible,.np button:focus-visible{outline:3px solid var(--eau);outline-offset:4px}
+.acts{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.b{display:inline-flex;align-items:center;min-height:56px;padding:0 1.7rem;border-radius:999px;font-weight:600;text-decoration:none;color:#fff;transition:background .2s}
+.b1{background:var(--sarcelle)}.b1:hover{background:#0a5a54}
+.b2{background:rgba(6,9,9,.55);border:1px solid rgba(255,255,255,.55)}.b2:hover{background:var(--nuit)}
+
+/* 1. La toiture : le défilement fait passer de janvier à novembre */
+.toit{--p:0;height:230vh}
+.toit-fixe{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+.toit-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.toit-apres{-webkit-mask-image:linear-gradient(100deg,#000 calc(var(--p)*118% - 18%),transparent calc(var(--p)*118%));mask-image:linear-gradient(100deg,#000 calc(var(--p)*118% - 18%),transparent calc(var(--p)*118%))}
+.toit-fixe::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(4,7,7,.94) 0,rgba(4,7,7,.72) 34%,rgba(4,7,7,0) 68%),linear-gradient(to bottom,rgba(4,7,7,.5),transparent 18%)}
+.toit-txt{position:absolute;z-index:2;left:var(--gut);right:var(--gut);bottom:clamp(6.5rem,15vh,9rem)}
+.toit-txt h1{font-size:clamp(2.6rem,7.2vw,6.6rem);max-width:13ch}
+.toit-txt p{font-size:clamp(1.05rem,1.4vw,1.3rem);margin-top:1.2rem;max-width:46ch;color:#e8eeec}
+.temps{position:absolute;z-index:2;left:var(--gut);right:var(--gut);bottom:clamp(1.8rem,4vh,3rem);display:flex;align-items:center;gap:1.1rem;font-weight:500;font-size:1rem;font-variant-numeric:tabular-nums}
+.temps i{flex:1;height:2px;background:rgba(255,255,255,.3)}
+.temps b{display:block;height:100%;background:var(--eau);transform-origin:left;transform:scaleX(var(--p))}
+.temps span:first-child{opacity:calc(1 - var(--p)*.55)}.temps span:last-child{opacity:calc(.45 + var(--p)*.55)}
+
+/* 2. La promesse */
+.dire{padding:var(--sec) var(--gut);display:grid;grid-template-columns:7fr 4fr;gap:clamp(2rem,5vw,6rem);align-items:end}
+.np .dire-g{font-family:var(--od-sten);font-weight:700;font-size:clamp(2.1rem,5vw,4.4rem);line-height:1.04;letter-spacing:-.04em;max-width:16ch}
+.dire-p{color:var(--gris);font-size:1.15rem}
+
+/* 3. Avant / après */
+.chantiers h2{padding:0 var(--gut);margin-bottom:clamp(2rem,4vw,3.5rem)}
+.ba{--x:50%;position:relative;aspect-ratio:16/9;max-height:92vh;width:100%;overflow:hidden;background:var(--nuit2)}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba-clip{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.ba-bar{position:absolute;top:0;bottom:0;left:var(--x);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
+.ba-bar span{position:absolute;top:50%;left:50%;width:60px;height:60px;margin:-30px;border-radius:50%;background:#fff}
+.ba-bar span::before,.ba-bar span::after{content:"";position:absolute;top:24px;width:11px;height:11px;border:solid var(--encre);border-width:0 0 2.5px 2.5px}
+.ba-bar span::before{left:15px;transform:rotate(45deg)}.ba-bar span::after{right:15px;transform:rotate(-135deg)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.ba:has(input:focus-visible) .ba-bar span{outline:3px solid var(--eau);outline-offset:4px}
+.ba-d{position:absolute;bottom:1.2rem;padding:.45rem .95rem;background:rgba(6,9,9,.78);border-radius:999px;font-size:.98rem;font-weight:500;pointer-events:none}
+.ba-d.g{left:var(--gut)}.ba-d.d{right:var(--gut)}
+.vign{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(.6rem,1.4vw,1.4rem);padding:1.4rem var(--gut) 0}
+.vign button{background:none;border:0;color:var(--gris);font:500 1rem/1.35 var(--od-text);text-align:left;cursor:pointer}
+.vign img{width:100%;aspect-ratio:16/10;object-fit:cover;margin-bottom:.7rem;opacity:.55;transition:opacity .2s}
+.vign button:hover img,.vign [aria-pressed=true] img{opacity:1}
+.vign [aria-pressed=true]{color:#fff}.vign [aria-pressed=true] img{box-shadow:0 0 0 3px var(--eau)}
+
+/* 4. Pourquoi */
+.pourquoi{margin-top:var(--sec);display:grid;grid-template-columns:1fr 1fr;background:var(--nuit2)}
+.pourquoi picture{position:relative;min-height:70vh}
+.pourquoi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pourquoi>div{padding:clamp(3rem,7vw,7rem) var(--gut) clamp(3rem,7vw,7rem) clamp(1.25rem,5vw,5rem)}
+.pourquoi h2{font-size:clamp(2rem,3.6vw,3.3rem)}
+.pourquoi>div>p{margin:1.5rem 0 2.6rem;color:var(--gris)}
+.pourquoi dl{display:grid;gap:1.7rem}
+.pourquoi dd{color:var(--gris);margin-top:.35rem}
+
+/* 5. Outils */
+.outils{position:relative;padding:min(62vw,74vh) var(--gut) var(--sec);isolation:isolate}
+.outils picture{position:absolute;z-index:-1;inset:0 0 auto}
+.outils img{width:100%;height:min(82vw,100vh);object-fit:cover;object-position:50% 30%}
+.outils picture::after{content:"";position:absolute;inset:30% 0 0;background:linear-gradient(to bottom,transparent,rgba(6,9,9,.78) 55%,var(--nuit))}
+.deux{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,7rem);margin-top:3rem}
+.deux p{margin-top:.7rem;color:#d5dddb}
+.outils .note{margin-top:2.6rem;font-size:1.15rem}
+
+/* 6. Clair */
+.clair{background:var(--brume);color:var(--encre);padding:var(--sec) var(--gut)}
+.lignes{margin-top:3rem;border-top:2px solid var(--encre)}
+.lignes div{display:grid;grid-template-columns:5fr 7fr;gap:1rem 3rem;padding:1.9rem 0;border-bottom:1px solid #c3cecb}
+.np .lignes dt{font-size:clamp(1.6rem,3vw,2.6rem);letter-spacing:-.035em}
+.lignes dd{font-size:1.15rem;color:#34413e}
+.engage{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,7rem);margin-top:var(--sec)}
+.engage h2{font-size:clamp(2rem,3.6vw,3.3rem)}
+.engage p{margin-top:1.3rem;color:#34413e}
+.engage ul{list-style:none;display:grid;gap:1.6rem;align-content:end}
+.engage li{color:#34413e}.engage b{display:block;color:var(--sarcelle);font-size:1.15rem}
+.legal{margin-top:3.5rem;font-size:.95rem;color:#4c5a57}
+
+/* 7. Étapes */
+.etapes{padding:var(--sec) var(--gut)}
+.etapes ol{list-style:none;counter-reset:e;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(1.5rem,3vw,3rem);margin-top:3.5rem}
+.etapes li{counter-increment:e;border-top:2px solid var(--sarcelle);padding-top:1.3rem}
+.etapes h3::before{content:counter(e) ". ";color:var(--eau)}
+.etapes p{margin-top:.6rem;color:var(--gris)}
+
+/* 8. Questions */
+.faq{padding:0 var(--gut) var(--sec);display:grid;grid-template-columns:5fr 7fr;gap:2rem clamp(2rem,6vw,7rem);align-items:start}
+.faq h2{font-size:clamp(2rem,3.6vw,3.3rem);position:sticky;top:6rem}
+.faq details{border-bottom:1px solid rgba(255,255,255,.2)}
+.faq summary{display:flex;justify-content:space-between;gap:1.5rem;padding:1.35rem 0;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.7rem;line-height:1;color:var(--eau)}
+.faq [open] summary::after{content:"\2212"}
+.np .faq h3,.faq h3{font-size:1.2rem}
+.faq details p{padding:0 2rem 1.6rem 0;color:var(--gris)}
+
+/* 9. Zone */
+.zone{background:var(--sarcelle);padding:var(--sec) var(--gut);display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,7rem)}
+.zone h2{font-size:clamp(2rem,3.6vw,3.3rem)}
+.zone p{margin-top:1.4rem;font-size:1.1rem}
+.zone ul{list-style:none;columns:2;column-gap:2.5rem}
+.zone li{break-inside:avoid}
+.zone a{display:flex;justify-content:space-between;align-items:baseline;padding:.85rem 0;border-bottom:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;font-weight:600;font-size:1.15rem}
+.zone a:hover{border-color:#fff}.zone span{font-weight:400;font-size:1rem}
+
+/* 10. Fin */
+.fin{position:relative;min-height:92vh;display:flex;align-items:flex-end;isolation:isolate}
+.fin img{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover}
+.fin::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(to top,rgba(4,7,7,.94),rgba(4,7,7,.6) 45%,transparent 85%)}
+.fin>div{padding:var(--sec) var(--gut) clamp(3rem,7vw,6rem)}
+.fin p{margin-top:1.2rem;font-size:1.15rem}
+
+@media (max-width:900px){
+  .dire,.pourquoi,.engage,.faq,.zone{grid-template-columns:1fr}
+  .etapes ol{grid-template-columns:1fr 1fr}
+  .pourquoi picture{min-height:56vw}.faq h2{position:static}
+  .pourquoi>div{padding-left:var(--gut)}
+}
+@media (max-width:760px){
+  .toit{height:200vh}
+  .ba{aspect-ratio:4/5}
+  .ba-d{font-size:.9rem;bottom:.9rem}.ba-d.g{left:.8rem}.ba-d.d{right:.8rem}
+  .vign{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.6rem}
+  .vign button{flex:0 0 42%;scroll-snap-align:start;padding:3px}
+  .deux,.lignes div,.etapes ol{grid-template-columns:1fr}
+  .outils{padding-top:70vw}.outils img{height:110vw}
+  .acts .b{flex:1 1 auto;justify-content:center;padding:0 1.2rem}
+  .temps{font-size:.92rem;gap:.7rem}
+  .toit-txt{bottom:5rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toit{height:auto;--p:.55}}
+/* Ajustements après relecture */
+.np h2{line-height:1.05;letter-spacing:-.04em;font-weight:700}
+.vign{align-items:start}
+.zone span{white-space:nowrap}
+.toit-fixe::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(to right,rgba(4,7,7,.72),rgba(4,7,7,.35) 45%,transparent 70%)}
+@media (max-width:760px){.vign{scroll-padding:0 var(--gut)}.zone ul{columns:1}.toit-fixe::before{display:none}}
+@media (max-height:700px) and (min-width:761px){.toit-txt h1{font-size:clamp(2.4rem,5vw,4rem)}}
+@media (max-width:760px){.toit-fixe::after{background:linear-gradient(to top,rgba(4,7,7,.95) 0,rgba(4,7,7,.74) 50%,rgba(4,7,7,.28) 78%,rgba(4,7,7,.45))}}
+  </style>
 </head>
 <body>
 
@@ -327,269 +349,171 @@
     <div class="odn-right"><a class="odn-tel" href="tel:0759654934">07 59 65 49 34</a><a class="odn-cta" href="/#contact">Devis gratuit</a></div>
   </div>
 </nav>
+<main class="np">
 
-  <div class="breadcrumb">
-    <nav class="breadcrumb-nav" aria-label="Fil d'Ariane">
-      <a href="https://www.orizondrone.fr/">OrizonDrone</a>
-      <span>›</span>
-      <span>Nettoyage par drone</span>
-    </nav>
+<section class="toit" id="toit" aria-labelledby="titre">
+  <div class="toit-fixe">
+    <picture>
+      <source media="(max-width:760px)" srcset="img/toit_avant_m.webp">
+      <img class="toit-img" src="img/toit_avant.webp" width="1600" height="900" fetchpriority="high" alt="Toiture en tuiles vue de dessus en janvier 2026, noircie par les mousses et les lichens">
+    </picture>
+    <picture>
+      <source media="(max-width:760px)" srcset="img/toit_apres_m.webp">
+      <img class="toit-img toit-apres" src="img/toit_apres.webp" width="1600" height="900" alt="La même toiture en novembre 2026, après traitement">
+    </picture>
+    <div class="toit-txt">
+      <h1 id="titre">Démoussage de toiture, sans monter sur le toit</h1>
+      <p>Je traite vos toitures et vos façades depuis le sol, par drone et à la perche, dans le Comminges et en Haute-Garonne.</p>
+      <div class="acts">
+        <a class="b b1" href="/#contact">Demander un devis gratuit</a>
+        <a class="b b2" href="tel:0759654934">07 59 65 49 34</a>
+      </div>
+    </div>
+    <div class="temps" aria-hidden="true">
+      <span>Janvier 2026</span><i><b></b></i><span>Novembre 2026</span>
+    </div>
   </div>
+</section>
 
-  <section class="hero">
-    <p class="hero-eyebrow">Toitures · Façades · Comminges et Haute-Garonne</p>
-    <h1>Nettoyage et démoussage<br /><span>par drone et à la perche</span></h1>
-    <p class="hero-sub">Je traite vos toitures et vos façades depuis le sol : le drone pour les hauteurs et les zones inaccessibles, la perche pour les parties basses et les finitions. Personne ne monte sur le toit, rien ne touche la couverture.</p>
-    <div class="hero-badges"><span class="badge">Drone et perche</span><span class="badge">Applicateur certifié Certibiocide</span><span class="badge">Sans échafaudage</span><span class="badge">Devis gratuit</span></div>
-    <div class="hero-cta">
-      <a href="tel:0759654934" class="btn-primary">07 59 65 49 34</a>
-      <a href="https://www.orizondrone.fr/#contact" class="btn-secondary">Demander un devis</a>
-    </div>
-  </section>
+<section class="dire">
+  <p class="dire-g">Personne ne monte sur le toit. Rien ne touche la couverture.</p>
+  <p class="dire-p">Ni échafaudage, ni haute pression. Le produit est pulvérisé au plus près de la surface, puis il agit au fil des pluies : la mousse et les lichens partent petit à petit.</p>
+</section>
 
-  <div class="ba-wrap">
-    <div class="ba-head">
-      <p class="section-label">Mes chantiers</p>
-      <h2 class="section-title">Avant, après : des toitures traitées</h2>
-      <p>Photos prises par drone au même endroit, avant le traitement puis quelques mois plus tard. Le produit agit au fil des pluies : la mousse et les lichens partent petit à petit.</p>
-    </div>
-    <div class="ba-tabs" role="tablist" aria-label="Choisir un chantier"><button type="button" class="ba-tab" role="tab">Toit vu de dessus</button><button type="button" class="ba-tab" role="tab">Maison</button><button type="button" class="ba-tab" role="tab">Bâtiment public</button><button type="button" class="ba-tab" role="tab">Toiture à pans</button><button type="button" class="ba-tab" role="tab">Tribune de stade</button></div>
-    <div class="ba" id="ba">
-      <img class="ba-ap" alt="" width="1600" height="900">
-      <div class="ba-clip"><img class="ba-av" alt="" width="1600" height="900"></div>
-      <div class="ba-bar"><span class="ba-knob" aria-hidden="true">&#8249;&#8250;</span></div>
-      <span class="ba-lbl l">Avant</span><span class="ba-lbl r">Après</span>
-      <input type="range" min="0" max="100" value="50" id="ba-in" aria-label="Glisser pour comparer avant et après">
-    </div>
-    <p class="ba-cap" id="ba-cap"></p>
+<section class="chantiers" aria-labelledby="h-ch">
+  <h2 id="h-ch">Cinq toitures, avant et après</h2>
+  <div class="ba" id="ba">
+    <img class="ba-ap" alt="" width="1600" height="900" loading="lazy">
+    <div class="ba-clip"><img class="ba-av" alt="" width="1600" height="900" loading="lazy"></div>
+    <div class="ba-bar"><span aria-hidden="true"></span></div>
+    <p class="ba-d g"></p><p class="ba-d d"></p>
+    <input type="range" min="0" max="100" value="50" id="ba-in" aria-label="Glisser pour comparer avant et après">
   </div>
-  <script>
-  {
-    const D=[{"k": "c", "t": "Toiture en tuiles, vue de dessus", "av": "janvier 2026", "ap": "novembre 2026"}, {"k": "a", "t": "Maison individuelle, tuiles canal", "av": "mars 2025", "ap": "décembre 2025"}, {"k": "d", "t": "Bâtiment public, toiture en tuiles", "av": "janvier 2026", "ap": "novembre 2026"}, {"k": "e", "t": "Bâtiment à plusieurs pans, tuiles canal", "av": "janvier 2026", "ap": "novembre 2026"}, {"k": "b", "t": "Tribune de stade, bac acier", "av": "avril 2025", "ap": "janvier 2026"}];
-    const ba=document.getElementById('ba'),av=ba.querySelector('.ba-av'),ap=ba.querySelector('.ba-ap'),inp=document.getElementById('ba-in'),cap=document.getElementById('ba-cap'),tabs=[...document.querySelectorAll('.ba-tab')];
-    const set=v=>{ba.style.setProperty('--p',v+'%');};
-    const show=i=>{const d=D[i];av.src='../net_'+d.k+'_av.webp';ap.src='../net_'+d.k+'_ap.webp';av.alt='Avant traitement : '+d.t;ap.alt='Après traitement : '+d.t;cap.textContent=d.t+' · avant : '+d.av+' · après : '+d.ap;tabs.forEach((t,j)=>t.setAttribute('aria-selected',j===i));inp.value=50;set(50);};
-    tabs.forEach((t,i)=>t.addEventListener('click',()=>show(i)));
-    inp.addEventListener('input',()=>set(inp.value));
-    show(0);
+  <div class="vign" role="group" aria-label="Choisir un chantier"></div>
+</section>
+
+<section class="pourquoi" aria-labelledby="h-pq">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/stab_mousses_m.webp">
+    <img src="/stab_mousses.webp" width="1400" height="795" loading="lazy" alt="Toiture agricole envahie par la mousse, vue par drone">
+  </picture>
+  <div>
+    <h2 id="h-pq">Une mousse ne reste jamais une question d'esthétique</h2>
+    <p>Mousses, lichens et algues s'installent sur toutes les toitures du Comminges, surtout sur les pans exposés au nord et sous les arbres. Les laisser faire coûte plus cher que de les traiter.</p>
+    <dl>
+      <div><dt>Elles gardent l'humidité</dt><dd>Une mousse fonctionne comme une éponge : la tuile reste mouillée bien après la pluie.</dd></div>
+      <div><dt>Le gel fait le reste</dt><dd>L'eau retenue gèle l'hiver, gonfle et finit par fendre ou soulever les tuiles.</dd></div>
+      <div><dt>Les gouttières se bouchent</dt><dd>Les débris descendent dans les chéneaux et les descentes, et l'eau déborde le long des murs.</dd></div>
+      <div><dt>La couverture vieillit plus vite</dt><dd>Traiter régulièrement prolonge la vie de la toiture et repousse une réfection bien plus coûteuse.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="outils" aria-labelledby="h-ou">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/terrain_pyrenees_m.webp">
+    <img src="/terrain_pyrenees.webp" width="1600" height="1200" loading="lazy" alt="Drone d'OrizonDrone en vol dans le Comminges, face aux Pyrénées enneigées">
+  </picture>
+  <h2 id="h-ou">Le drone en hauteur, la perche au plus près</h2>
+  <div class="deux">
+    <div>
+      <h3>Le drone</h3>
+      <p>Il traite les grandes surfaces et tout ce qu'on n'atteint pas sans échafaudage : faîtages, pans hauts, toitures en pente forte, bâtiments de plusieurs niveaux.</p>
+    </div>
+    <div>
+      <h3>La perche</h3>
+      <p>Elle prend le relais sur les parties basses, les bordures, les murets et les façades de plain-pied, avec des finitions précises autour des fenêtres et des ouvertures.</p>
+    </div>
+  </div>
+  <p class="note">Je choisis l'outil selon le bâtiment. Sur la plupart des chantiers, j'utilise les deux, toujours depuis le sol.</p>
+</section>
+
+<section class="clair" aria-labelledby="h-tr">
+  <h2 id="h-tr">Ce que je traite</h2>
+  <dl class="lignes">
+    <div><dt>Toitures</dt><dd>Tuiles canal et mécaniques, ardoises, fibrociment, bac acier. Traitement des mousses, lichens et algues sur l'ensemble des pans.</dd></div>
+    <div><dt>Façades</dt><dd>Enduits, pierre, brique et bardages verdis ou noircis par les algues et les salissures, y compris en hauteur.</dd></div>
+    <div><dt>Bâtiments anciens</dt><dd>Sur la pierre et les édifices protégés, le produit et le dosage sont choisis au cas par cas, avec l'accord de l'architecte ou du gestionnaire.</dd></div>
+  </dl>
+
+  <div class="engage">
+    <div>
+      <h2>Le bon produit, la juste dose, au bon endroit</h2>
+      <p>Je suis titulaire du Certibiocide, le certificat exigé pour utiliser à titre professionnel les produits de traitement des toitures et des façades. C'est une formation à l'usage raisonné de ces produits, et à la protection des personnes et de l'environnement autour du chantier.</p>
+      <p>Je n'emploie que des produits autorisés pour cet usage, comparés avant d'être choisis, et appliqués à la dose nécessaire, pas plus.</p>
+    </div>
+    <ul>
+      <li><b>Les abords protégés.</b> Plantations, bassins, récupération d'eau de pluie et animaux : on les repère ensemble avant de commencer.</li>
+      <li><b>La météo respectée.</b> Pas de traitement avec du vent ou de la pluie annoncée, pour que le produit reste où il doit être.</li>
+      <li><b>Une application ciblée.</b> Sans haute pression ni ruissellement inutile, sans arroser le jardin ni les voisins.</li>
+    </ul>
+  </div>
+  <p class="legal">Utilisez les produits biocides avec précaution. Avant toute utilisation, lisez l'étiquette et les informations concernant le produit. Fiches de données de sécurité disponibles sur demande.</p>
+</section>
+
+<section class="etapes" aria-labelledby="h-et">
+  <h2 id="h-et">Du premier appel au toit propre</h2>
+  <ol>
+    <li><h3>Vous m'envoyez l'adresse</h3><p>Avec quelques photos si vous en avez. J'estime la surface sur une vue aérienne et je vous envoie un devis gratuit.</p></li>
+    <li><h3>On prépare</h3><p>Je fais les démarches de vol si besoin, je fixe la date selon la météo et je vous explique les précautions à prendre.</p></li>
+    <li><h3>J'interviens</h3><p>Drone et perche, depuis le sol. Le bâtiment peut rester occupé : il suffit de fermer les fenêtres du côté traité.</p></li>
+    <li><h3>Le temps fait le reste</h3><p>Mousses et lichens se détachent au fil des pluies. Je peux revenir contrôler le résultat au drone.</p></li>
+  </ol>
+</section>
+
+<section class="faq" id="questions" aria-labelledby="h-fq">
+  <h2 id="h-fq">Vos questions sur le démoussage par drone</h2>
+  <div><details><summary><h3>Pourquoi utiliser un drone pour démousser une toiture ?</h3></summary><p>Parce que personne n'a besoin de monter sur le toit. Le drone traite les parties hautes et difficiles d'accès depuis le sol, sans échafaudage ni engin de levage, et sans marcher sur les tuiles, ce qui évite d'en casser. C'est plus sûr pour l'intervenant et plus doux pour la couverture.</p></details><details><summary><h3>Drone ou perche : comment choisissez-vous ?</h3></summary><p>Selon le bâtiment. Le drone prend les grandes surfaces, les parties hautes et les zones qu'on ne peut pas atteindre autrement. La perche sert pour les parties basses, les bordures et les finitions, au plus près du support. Sur beaucoup de chantiers, j'utilise les deux.</p></details><details><summary><h3>Quand voit-on le résultat ?</h3></summary><p>Le traitement agit progressivement. Les mousses et les lichens meurent, puis se détachent au fil des pluies. Selon le support et la météo, il faut compter plusieurs semaines à quelques mois pour voir la toiture vraiment propre. C'est normal, et c'est ce qui évite de devoir frotter ou passer au jet haute pression.</p></details><details><summary><h3>Le traitement abîme-t-il les tuiles ou les ardoises ?</h3></summary><p>Non. Il n'y a aucun contact avec la couverture et aucun jet haute pression : le produit est pulvérisé, puis il agit seul. La haute pression, au contraire, peut user la surface des tuiles et faire entrer l'eau sous la couverture.</p></details><details><summary><h3>Y a-t-il des précautions à prendre chez moi ?</h3></summary><p>Oui, quelques-unes, et je vous les explique avant l'intervention : fenêtres fermées du côté traité, véhicules, animaux et mobilier de jardin éloignés de la zone, pas de passage sous la zone pendant la pulvérisation. Je regarde aussi avec vous les plantations, les bassins et la récupération d'eau de pluie à protéger.</p></details><details><summary><h3>Quelle est la meilleure période pour traiter ?</h3></summary><p>Il faut un temps sec, sans vent fort ni gel, et sans pluie annoncée juste après l'application, pour que le produit ait le temps d'agir. Le printemps et l'automne conviennent bien en général. Je fixe la date en fonction de la météo des jours qui viennent.</p></details><details><summary><h3>Faut-il une autorisation pour faire voler le drone ?</h3></summary><p>Selon le lieu, oui : zone habitée, proximité d'un aérodrome, site protégé. Je suis télépilote certifié et je m'occupe de toutes les démarches avant l'intervention. Vous n'avez rien à faire de votre côté.</p></details><details><summary><h3>Comment est établi le devis ?</h3></summary><p>À partir de l'adresse et de quelques photos, j'estime la surface sur une vue aérienne, puis j'ajuste selon le support, son état, l'accès et le déplacement. Le devis est gratuit et sans engagement.</p></details></div>
+</section>
+
+<section class="zone" aria-labelledby="h-zo">
+  <div>
+    <h2 id="h-zo">Autour de Boussens, dans un rayon de 40 km</h2>
+    <p>Comminges, Volvestre et Couserans en priorité. Plus loin en Haute-Garonne, en Ariège, dans les Hautes-Pyrénées et le Gers, sur demande.</p>
+  </div>
+  <ul>
+    <li><a href="/cazeres/nettoyage-drone/">Cazères <span>10 km</span></a></li>
+    <li><a href="/saint-gaudens/nettoyage-drone/">Saint-Gaudens <span>25 km</span></a></li>
+    <li><a href="/carbonne/nettoyage-drone/">Carbonne <span>30 km</span></a></li>
+    <li><a href="/montrejeau/nettoyage-drone/">Montréjeau <span>35 km</span></a></li>
+    <li><a href="/saint-girons/nettoyage-drone/">Saint-Girons <span>40 km</span></a></li>
+    <li><a href="/muret/nettoyage-drone/">Muret <span>45 km</span></a></li>
+    <li><a href="/luchon/nettoyage-drone/">Luchon <span>70 km</span></a></li>
+    <li><a href="/foix/nettoyage-drone/">Foix <span>75 km</span></a></li>
+  </ul>
+</section>
+
+<section class="fin" aria-labelledby="h-fi">
+  <picture>
+    <source media="(max-width:760px)" srcset="img/net_e_ap_m.webp">
+    <img src="/net_e_ap.webp" width="1600" height="900" loading="lazy" alt="Toiture à plusieurs pans en tuiles canal, après traitement">
+  </picture>
+  <div>
+    <h2 id="h-fi">Une toiture ou une façade à traiter ?</h2>
+    <p>Envoyez-moi l'adresse et quelques photos : j'estime la surface et je vous envoie un devis gratuit.</p>
+    <div class="acts">
+      <a class="b b1" href="/#contact">Demander un devis gratuit</a>
+      <a class="b b2" href="tel:0759654934">07 59 65 49 34</a>
+    </div>
+  </div>
+</section>
+</main>
+<script>
+(function(){
+  var t=document.getElementById('toit'),q=false;
+  if(!matchMedia('(prefers-reduced-motion:reduce)').matches){
+    var f=function(){q=false;var h=t.offsetHeight-innerHeight,p=Math.min(1,Math.max(0,(scrollY-t.offsetTop)/(h*.82)));t.style.setProperty('--p',p.toFixed(4));};
+    addEventListener('scroll',function(){if(!q){q=true;requestAnimationFrame(f);}},{passive:true});addEventListener('resize',f);f();
   }
-  </script>
-
-
-  <div class="divider"></div>
-
-  <section class="m-light">
-    <div class="container">
-      <p class="section-label">Pourquoi traiter</p>
-      <h2 class="section-title">Une mousse ne reste jamais<br />qu'une question d'esthétique</h2>
-      <p class="section-intro">Mousses, lichens et algues s'installent sur toutes les toitures du Comminges, surtout sur les pans exposés au nord et sous les arbres. Les laisser faire coûte plus cher que de les traiter.</p>
-      <div class="why">
-        <div><b>Elles gardent l'humidité</b><p>Une mousse fonctionne comme une éponge : la tuile reste mouillée bien après la pluie.</p></div>
-        <div><b>Le gel fait le reste</b><p>L'eau retenue gèle l'hiver, gonfle et finit par fendre ou soulever les tuiles.</p></div>
-        <div><b>Les gouttières se bouchent</b><p>Les débris descendent dans les chéneaux et les descentes, et l'eau déborde le long des murs.</p></div>
-        <div><b>La couverture vieillit plus vite</b><p>Traiter régulièrement prolonge la vie de la toiture et repousse une réfection bien plus coûteuse.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <section class="m-dark">
-    <div class="container">
-      <p class="section-label">Deux outils, une seule méthode</p>
-      <h2 class="section-title">Le drone en hauteur,<br />la perche au plus près</h2>
-      <p class="section-intro">Je choisis l'outil selon le bâtiment, et sur la plupart des chantiers j'utilise les deux. Dans tous les cas, le traitement se fait depuis le sol.</p>
-      <div class="tools">
-        <div class="tool"><svg viewBox="0 0 84 84" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M30 32h24M42 28v8M22 24h16M46 24h16"/><circle cx="30" cy="24" r="1.5" fill="currentColor"/><circle cx="54" cy="24" r="1.5" fill="currentColor"/><path d="M30 24v8M54 24v8"/><rect x="34" y="32" width="16" height="9" rx="2"/><path d="M42 41v8"/><path d="M42 49l-9 22M42 49l0 24M42 49l9 22" stroke-dasharray="2 4" opacity=".7"/></svg>
-          <h3>Le drone</h3>
-          <p>Il traite les grandes surfaces et tout ce qu'on n'atteint pas sans échafaudage : faîtages, pans hauts, toitures en pente forte, bâtiments de plusieurs niveaux.</p>
-          <ul><li>Aucun intervenant sur la toiture</li><li>Ni échafaudage ni engin de levage</li><li>Idéal pour les grands bâtiments et les accès difficiles</li></ul>
-        </div>
-        <div class="tool"><svg viewBox="0 0 84 84" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M16 74L62 18"/><path d="M62 18l6-4M62 18l2 6"/><path d="M68 14l-8 14M68 14l2 14M68 14l8 10" stroke-dasharray="2 4" opacity=".7"/><path d="M10 74h22"/><circle cx="22" cy="62" r="2.5"/></svg>
-          <h3>La perche</h3>
-          <p>Elle prend le relais sur les parties basses, les bordures, les murets et les façades de plain-pied, pour une application précise, au plus près du support.</p>
-          <ul><li>Application ciblée, sans projection inutile</li><li>Finitions autour des fenêtres et des ouvertures</li><li>Parfaite pour les petites surfaces</li></ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <section class="m-light">
-    <div class="container">
-      <p class="section-label">Ce que je traite</p>
-      <h2 class="section-title">Toitures, façades<br />et abords</h2>
-      <div class="supports">
-        <div class="card"><p class="card-num">01</p><h3>Toitures</h3><p>Tuiles canal et mécaniques, ardoises, fibrociment, bac acier. Traitement des mousses, lichens et algues sur l'ensemble des pans.</p><div class="tags"><span class="tag">Tuile</span><span class="tag">Ardoise</span><span class="tag">Bac acier</span></div></div>
-        <div class="card"><p class="card-num">02</p><h3>Façades</h3><p>Enduits, pierre, brique et bardages verdis ou noircis par les algues et les salissures, y compris en hauteur.</p><div class="tags"><span class="tag">Enduit</span><span class="tag">Pierre</span><span class="tag">Bardage</span></div></div>
-        <div class="card"><p class="card-num">03</p><h3>Bâtiments anciens</h3><p>Sur la pierre et les édifices protégés, le produit et le dosage sont choisis au cas par cas, avec l'accord de l'architecte ou du gestionnaire.</p><div class="tags"><span class="tag">Patrimoine</span><span class="tag">Au cas par cas</span></div></div>
-      </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <section class="m-dark">
-    <div class="container eng">
-      <div>
-        <p class="section-label">Mon engagement</p>
-        <h2 class="section-title">Le bon produit,<br />la juste dose, au bon endroit</h2>
-        <p>Je suis titulaire du Certibiocide, le certificat exigé pour utiliser à titre professionnel les produits de traitement des toitures et des façades. Ce n'est pas qu'un papier : c'est une formation à l'usage raisonné de ces produits, et à la protection des personnes et de l'environnement autour du chantier.</p>
-        <p>Concrètement, je compare les produits avant de les utiliser, je n'emploie que des produits autorisés pour cet usage, et je les applique à la dose nécessaire, pas plus. Le drone et la perche permettent de pulvériser exactement là où il faut, sans arroser le jardin ni les voisins.</p>
-        <p class="legal-note">Utilisez les produits biocides avec précaution. Avant toute utilisation, lisez l'étiquette et les informations concernant le produit. Fiches de données de sécurité disponibles sur demande.</p>
-      </div>
-      <ol>
-        <li><b>Des produits choisis</b>Des produits autorisés pour cet usage, comparés et sélectionnés selon le support et son état.</li>
-        <li><b>La juste dose</b>Le dosage nécessaire, rien de plus. Pas de surdosage « pour être sûr ».</li>
-        <li><b>Une application ciblée</b>Pulvérisation au plus près de la surface, sans haute pression ni ruissellement inutile.</li>
-        <li><b>Les abords protégés</b>Plantations, bassins, récupération d'eau de pluie et animaux : on les repère ensemble avant de commencer.</li>
-        <li><b>La météo respectée</b>Pas de traitement avec du vent ou de la pluie annoncée, pour que le produit reste où il doit être.</li>
-      </ol>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <section class="m-light">
-    <div class="container">
-      <p class="section-label">Le déroulé</p>
-      <h2 class="section-title">Simple, du premier appel<br />au toit propre</h2>
-      <ol class="pst">
-        <li><span>01</span><h3>Vous m'envoyez l'adresse</h3><p>Avec quelques photos si vous en avez. J'estime la surface sur une vue aérienne et je vous envoie un devis gratuit.</p></li>
-        <li><span>02</span><h3>On prépare</h3><p>Je fais les démarches de vol si besoin, je fixe la date selon la météo et je vous explique les précautions à prendre.</p></li>
-        <li><span>03</span><h3>J'interviens</h3><p>Drone et perche, depuis le sol. Le bâtiment peut rester occupé : il suffit de fermer les fenêtres du côté traité.</p></li>
-        <li><span>04</span><h3>Le temps fait le reste</h3><p>Mousses et lichens se détachent au fil des pluies. Je peux revenir contrôler le résultat au drone.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <section id="questions" class="m-dark">
-    <div class="container">
-      <p class="section-label">Questions fréquentes</p>
-      <h2 class="section-title">Vos questions sur<br />le démoussage par drone</h2>
-      <div class="pfs">
-        <details class="pf"><summary><h3>Pourquoi utiliser un drone pour démousser une toiture ?</h3></summary><p>Parce que personne n'a besoin de monter sur le toit. Le drone traite les parties hautes et difficiles d'accès depuis le sol, sans échafaudage ni engin de levage, et sans marcher sur les tuiles, ce qui évite d'en casser. C'est plus sûr pour l'intervenant et plus doux pour la couverture.</p></details>
-        <details class="pf"><summary><h3>Drone ou perche : comment choisissez-vous ?</h3></summary><p>Selon le bâtiment. Le drone prend les grandes surfaces, les parties hautes et les zones qu'on ne peut pas atteindre autrement. La perche sert pour les parties basses, les bordures et les finitions, au plus près du support. Sur beaucoup de chantiers, j'utilise les deux.</p></details>
-        <details class="pf"><summary><h3>Quand voit-on le résultat ?</h3></summary><p>Le traitement agit progressivement. Les mousses et les lichens meurent, puis se détachent au fil des pluies. Selon le support et la météo, il faut compter plusieurs semaines à quelques mois pour voir la toiture vraiment propre. C'est normal, et c'est ce qui évite de devoir frotter ou passer au jet haute pression.</p></details>
-        <details class="pf"><summary><h3>Le traitement abîme-t-il les tuiles ou les ardoises ?</h3></summary><p>Non. Il n'y a aucun contact avec la couverture et aucun jet haute pression : le produit est pulvérisé, puis il agit seul. La haute pression, au contraire, peut user la surface des tuiles et faire entrer l'eau sous la couverture.</p></details>
-        <details class="pf"><summary><h3>Y a-t-il des précautions à prendre chez moi ?</h3></summary><p>Oui, quelques-unes, et je vous les explique avant l'intervention : fenêtres fermées du côté traité, véhicules, animaux et mobilier de jardin éloignés de la zone, pas de passage sous la zone pendant la pulvérisation. Je regarde aussi avec vous les plantations, les bassins et la récupération d'eau de pluie à protéger.</p></details>
-        <details class="pf"><summary><h3>Quelle est la meilleure période pour traiter ?</h3></summary><p>Il faut un temps sec, sans vent fort ni gel, et sans pluie annoncée juste après l'application, pour que le produit ait le temps d'agir. Le printemps et l'automne conviennent bien en général. Je fixe la date en fonction de la météo des jours qui viennent.</p></details>
-        <details class="pf"><summary><h3>Faut-il une autorisation pour faire voler le drone ?</h3></summary><p>Selon le lieu, oui : zone habitée, proximité d'un aérodrome, site protégé. Je suis télépilote certifié et je m'occupe de toutes les démarches avant l'intervention. Vous n'avez rien à faire de votre côté.</p></details>
-        <details class="pf"><summary><h3>Comment est établi le devis ?</h3></summary><p>À partir de l'adresse et de quelques photos, j'estime la surface sur une vue aérienne, puis j'ajuste selon le support, son état, l'accès et le déplacement. Le devis est gratuit et sans engagement.</p></details>
-      </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <section class="m-light">
-    <div class="container">
-      <p class="section-label">Zone d'intervention</p>
-      <h2 class="section-title">Autour de Boussens,<br />dans un rayon de 40 km</h2>
-      <div class="deux-col">
-        <div>
-          <p>Basé à Boussens, je réalise vos démoussages et nettoyages de toitures en priorité dans le Comminges, le Volvestre et le Couserans, dans un rayon d'environ 40 km : de Saint-Gaudens à Cazères, de Carbonne à Saint-Girons.</p>
-          <p>Plus loin, en Haute-Garonne, en Ariège, dans les Hautes-Pyrénées et le Gers, sur demande. Particuliers, collectivités, entreprises : devis gratuit.</p>
-        </div>
-        <ul class="liste-zones">
-          <li>Comminges : <a href="/saint-gaudens/nettoyage-drone/" style="color:inherit">Saint-Gaudens</a>, <a href="/montrejeau/nettoyage-drone/" style="color:inherit">Montréjeau</a>, Aurignac, Saint-Martory, Salies-du-Salat, L'Isle-en-Dodon</li>
-          <li>Volvestre et vallée de la Garonne : <a href="/cazeres/nettoyage-drone/" style="color:inherit">Cazères</a>, Martres-Tolosane, Le Fousseret, <a href="/carbonne/nettoyage-drone/" style="color:inherit">Carbonne</a>, Rieux-Volvestre</li>
-          <li>Couserans (09) : <a href="/saint-girons/nettoyage-drone/" style="color:inherit">Saint-Girons</a>, Saint-Lizier</li>
-          <li>Sur demande : <a href="/muret/nettoyage-drone/" style="color:inherit">Muret</a>, Toulouse, <a href="/foix/nettoyage-drone/" style="color:inherit">Foix</a>, <a href="/luchon/nettoyage-drone/" style="color:inherit">Luchon</a>, Tarbes, Auch</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <section class="m-dark">
-    <div class="container">
-      <p class="section-label">Intervention par ville</p>
-      <h2 class="section-title">Villes desservies</h2>
-      <p class="section-intro">Pages dédiées par commune pour chaque prestation.</p>
-      <div class="zones-villes">
-        <a href="/saint-gaudens/nettoyage-drone/" class="ville-link">
-          <span class="ville-nom">Saint-Gaudens</span>
-          <span class="ville-dept">Dép. 31</span>
-        </a>
-        <a href="/cazeres/nettoyage-drone/" class="ville-link">
-          <span class="ville-nom">Cazères</span>
-          <span class="ville-dept">Dép. 31</span>
-        </a>
-        <a href="/carbonne/nettoyage-drone/" class="ville-link">
-          <span class="ville-nom">Carbonne</span>
-          <span class="ville-dept">Dép. 31</span>
-        </a>
-        <a href="/muret/nettoyage-drone/" class="ville-link">
-          <span class="ville-nom">Muret</span>
-          <span class="ville-dept">Dép. 31</span>
-        </a>
-        <a href="/montrejeau/nettoyage-drone/" class="ville-link">
-          <span class="ville-nom">Montréjeau</span>
-          <span class="ville-dept">Dép. 31</span>
-        </a>
-        <a href="/luchon/nettoyage-drone/" class="ville-link">
-          <span class="ville-nom">Luchon</span>
-          <span class="ville-dept">Dép. 31</span>
-        </a>
-        <a href="/foix/nettoyage-drone/" class="ville-link">
-          <span class="ville-nom">Foix</span>
-          <span class="ville-dept">Dép. 09</span>
-        </a>
-        <a href="/saint-girons/nettoyage-drone/" class="ville-link">
-          <span class="ville-nom">Saint-Girons</span>
-          <span class="ville-dept">Dép. 09</span>
-        </a></div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <section class="m-light">
-    <div class="container">
-      <p class="section-label">Nos autres prestations</p>
-      <h2 class="section-title">Découvrez aussi</h2>
-      <div class="autres-prestations">
-        <a href="/photogrammetrie-drone/" class="prestation-link">
-          <span>Photogrammétrie</span>
-          <small>Relevé 3D, orthophoto</small>
-        </a>
-        <a href="/inspection-drone/" class="prestation-link">
-          <span>Inspection technique</span>
-          <small>Toitures, façades, bâtiments</small>
-        </a>
-        <a href="/captation-aerienne/" class="prestation-link">
-          <span>Captation aérienne</span>
-          <small>Photos & vidéos pro</small>
-        </a></div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <section class="m-color">
-    <div class="container">
-      <div class="contact-block">
-        <h2>Une toiture ou une façade à traiter ?</h2>
-        <p>Envoyez-moi l'adresse et quelques photos : j'estime la surface et je vous envoie un devis gratuit.</p>
-        <div class="hero-cta">
-          <a href="tel:0759654934" class="btn-primary">07 59 65 49 34</a>
-          <a href="https://www.orizondrone.fr/#contact" class="btn-secondary">Formulaire de contact</a>
-        </div>
-        <div class="contact-info">
-          <a href="mailto:orizondrone@gmail.com">orizondrone@gmail.com</a>
-          <span style="color:rgba(15,118,110,0.25)">·</span>
-          <span>Boussens (31360) — Comminges</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer class="odf">
+  var D=[['e','Bâtiment à plusieurs pans, tuiles canal','janvier 2026','novembre 2026'],['a','Maison individuelle, tuiles canal','mars 2025','décembre 2025'],['d','Bâtiment public, toiture en tuiles','janvier 2026','novembre 2026'],['b','Tribune de stade, bac acier','avril 2025','janvier 2026'],['c','Toiture en tuiles, vue de dessus','janvier 2026','novembre 2026']];
+  var ba=document.getElementById('ba'),i=document.getElementById('ba-in'),v=document.querySelector('.vign'),m=innerWidth<=760?'_m':'';
+  var set=function(x){ba.style.setProperty('--x',x+'%');};
+  var show=function(n){var d=D[n],a=ba.querySelector('.ba-av'),p=ba.querySelector('.ba-ap');a.src=(m?'img':'')+'/net_'+d[0]+'_av'+m+'.webp';p.src=(m?'img':'')+'/net_'+d[0]+'_ap'+m+'.webp';a.alt='Avant traitement : '+d[1];p.alt='Après traitement : '+d[1];ba.querySelector('.g').textContent='Avant, '+d[2];ba.querySelector('.d').textContent='Après, '+d[3];[].forEach.call(v.children,function(b,j){b.setAttribute('aria-pressed',j===n);});i.value=50;set(50);};
+  D.forEach(function(d,n){var b=document.createElement('button');b.type='button';b.innerHTML='<img src="img/net_'+d[0]+'_v.webp" alt="" width="240" height="135" loading="lazy">'+d[1];b.onclick=function(){show(n);};v.appendChild(b);});
+  i.addEventListener('input',function(){set(i.value);});show(0);
+})();
+</script>
+<footer class="odf">
   <div class="odf-in">
     <div class="odf-id"><a href="/" class="odf-logo">ORIZON<span>DRONE</span></a><p>Photogrammétrie, inspection et nettoyage par drone. Thomas Lécussan, télépilote basé à Boussens (31).</p><a class="odf-tel" href="tel:0759654934">07 59 65 49 34</a><a class="odf-mail" href="mailto:orizondrone@gmail.com">orizondrone@gmail.com</a><a class="odf-cta" href="/#contact">Demander un devis</a><a class="odf-aop" href="/a-propos/"><img src="/aop_blanc.png" alt="" width="40" height="40" loading="lazy"><span>Membre fondateur d'AOP-Drones</span></a></div>
     <div class="odf-col"><h2>Professionnels</h2><ul><li><a href="/photogrammetrie-drone/">Photogrammétrie et 3D</a></li><li><a href="/inspection-drone/">Inspection</a></li><li><a href="/nettoyage-drone/">Nettoyage et démoussage</a></li><li><a href="/captation-aerienne/">Photo et vidéo aérienne</a></li></ul><h2 class="odf-h2b">Particuliers</h2><ul><li><a href="/particuliers/">Votre maison en 3D</a></li><li><a href="/particuliers/">Métré et inspection</a></li><li><a href="/plans-declaration-prealable/">Plans pour déclaration préalable</a></li><li><a href="/calcul-surface-toiture/">Calculer la surface de son toit</a></li></ul></div>
